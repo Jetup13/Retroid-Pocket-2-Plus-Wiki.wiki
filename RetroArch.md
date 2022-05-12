@@ -6,7 +6,7 @@ You can easily add L3/R3 buttons through an overlay.
 
 2. Create a `Overlays\` folder in your `Internal shared storage\RetroArch` folder
 
-3. Extract the folder to the newly created `Overlay\` folder
+3. Extract the folder to the newly created `Overlays\` folder
 
 4. In RetroArch: Settings > On-Screen Display > On-Screen Overlay > Overlay Preset > Hit Parent Directory 7 times > Select `/storage/emulated/O/RetroArch/Overlays/menul3r3.cfg`. Save configuration after applying
 
