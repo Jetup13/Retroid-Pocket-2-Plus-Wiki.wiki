@@ -4,11 +4,11 @@ Setting up RetroArch can seem hectic and overwhelming at it first. Here's a few 
 
 _Anything with a ✓ is up to the user_
 
-To save configuration: Main Menu > Configuration File > Save Current Configuration
+To save configuration: `Main Menu > Configuration File > Save Current Configuration`
 
 |RetroArch > Settings >|Change|User Preference|Note|
 |:---------------------|:-----|:--------------|:---|
-|`Input`|Maximum Users > 1|✓|Leave to 5 if you planc on using multiple controllers
+|`Input`|Maximum Users > 1|✓|Leave to 5 if you plan on using multiple controllers
 ||Heptic/FeedbackVibration > Enable Device Vibration (For Supported Cores) > On|
 ||Menu Controls > All Users Control Menu > On|
 ||
