@@ -6,6 +6,8 @@ _Anything with a ✓ is up to the user_
 
 To save configuration: `Main Menu > Configuration File > Save Current Configuration`
 
+`Settings`
+
 |RetroArch > Settings >|Change|User Preference|Note|
 |:---------------------|:-----|:--------------|:---|
 |`Input`|Maximum Users > 1|✓|Leave to 5 if you plan on using multiple controllers
@@ -66,6 +68,8 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 |Reset Game|B|✓|
 |Quit RetroArch|R2|✓|
 |Menu (Toggle)|X|✓|Backup toggle|
+
+</details>
 
 `Retroarch.cfg file`
 
@@ -160,6 +164,14 @@ Video Shaders|`/data/user/0/com.retroarch.*/shaders/`
 Image 1|Image 2|
 :---|:---|
 ![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/filebrowser1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/filebrowser2.png)|
+
+# RetroAchievements 
+
+RetroAchievements are achievements for retro games. Simply create an account with [RetroAchievements](http://retroachievements.org/) and sign in on RetroArch.
+
+RetroArch > Settings > Achievements > On
+
+Not every game is supported. Make sure your using the correct roms as mentioned in the games linked hashes. 
 
 # Vibration
 
