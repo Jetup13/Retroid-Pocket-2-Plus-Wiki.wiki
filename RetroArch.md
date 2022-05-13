@@ -61,14 +61,21 @@ Video Filters|`/data/user/0/com.retroarch.*/filters/video`
 Video Shaders|`/data/user/0/com.retroarch.*/shaders/`
 
 `File Browser on Android`
-
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/filebrowser1.png)
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/filebrowser2.png)
+Image 1|Image 2|
+:---|:---|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/filebrowser1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/filebrowser2.png)|
 
 # Vibration
 
-1. RetroArch > Settings > Input > Haptic Feedback/Vibration > Enable Device Vibration (For Supported Cores)
+Make sure to enable device vibration in RetroArch 
 
-2. For PSX cores: RetroArch Quick Menu > Controls > Port 1 Controls > DualShock. Not all games support DualShock controller
+RetroArch > Settings > Input > Haptic Feedback/Vibration > Enable Device Vibration (For Supported Cores) > On. Save Configuration
 
-3. For Dreamcast cores: RetroArch Quick Menu > Options > Input > Purupuru Pack/Vibration Pack
+Core|Setting|Notes|
+:------|:------|:----|
+Cannonball (Outrun)|Enabled by default|
+Duckstation|RetroArch Quick Menu > Controls > Port 1 Controls > Analog Controller (DualShock).|Core will auto switch after setting to DualShock for non-supported games
+Flycast|RetroArch Quick Menu > Options > Input > Purupuru Pack/Vibration Pack
+PCSX-Rearmed|RetroArch Quick Menu > Controls > Port 1 Controls > DualShock.|Not all games use DualShock
+Swanstation|RetroArch Quick Menu > Controls > Port 1 Controls > Analog Controller (DualShock).|Core will auto switch after setting to DualShock for non-supported games
+vitaQuake II (Quake 2)|RetroArch Quick Menu > Options > Input > Rumble Effects
