@@ -9,7 +9,7 @@ To save configuration: `Main Menu > Configuration File > Save Current Configurat
 |RetroArch > Settings >|Change|User Preference|Note|
 |:---------------------|:-----|:--------------|:---|
 |`Input`|Maximum Users > 1|✓|Leave to 5 if you plan on using multiple controllers
-||Heptic/FeedbackVibration > Enable Device Vibration (For Supported Cores) > On|
+||[Heptic Feedback/Vibration > Enable Device Vibration (For Supported Cores) > On](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/wiki/RetroArch#vibration)|
 ||Menu Controls > All Users Control Menu > On|
 ||
 ||
@@ -69,7 +69,9 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 
 `Retroarch.cfg file`
 
-Here's the `retroarch.cfg` for each Retroarch. These are the with the changes shown above. DO NOT MIX RETROARCH CONFIG FILES. Some parts of a config are meant for the version being loaded (Such as directory's for cores and online updater addresses) 
+Here's the `retroarch.cfg` for each Retroarch. These are the with the changes shown above. `DO NOT MIX RETROARCH CONFIG FILES`. Some parts of a config are meant for the version being loaded (Such as directory's for cores and online updater addresses). These configs assume you have your controller set to `Xbox` 
+
+_I highly suggest setting up RetroArch yourself._
 
 |RetroArch version|File Location|
 |:----------------|:------------|
@@ -77,7 +79,6 @@ RetroArch (AArch64)|[Internal shared storage\Android\data\com.retroarch.aarch64\
 RetroArch Plus|Will update later
 RetroArch 32 Bit|Internal shared storage\Android\data\com.retroarch.ra32\files
 RetroArch|Will update later
-
 
 # Adding L3/R3
 
