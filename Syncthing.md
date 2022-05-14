@@ -28,7 +28,7 @@
 `What you need`:
 
 1. [SyncThing](https://play.google.com/store/apps/details?id=com.nutomic.syncthingandroid)
-2. [RetroArch](https://www.retroarch.com/?page=platforms)_*Not needed but this guide will reference folders related to RetroArch_
+2. [RetroArch](https://www.retroarch.com/?page=platforms)_ *Not needed but this guide will reference folders related to RetroArch_
 
 `Setup`
 
