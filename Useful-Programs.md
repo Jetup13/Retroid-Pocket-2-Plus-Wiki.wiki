@@ -1,3 +1,9 @@
+# CDMage
+
+[CDMage](https://www.romhacking.net/utilities/1435/) is a useful program to use if (for some reason) you don't want to use CHD files but want single bin/cue files for your disc based games. The program has more usages sure as extract files from a game.
+
+Simply Load Cue > File > Save As > (Don't change track modes) Ok
+
 # CHDMan
 
 CHD is a compressed file format. It can be used for various emulators and is quite useful to save on space. You can use CHDMan to convert your bin/cue, bin/gdi, or iso files to chd.
@@ -17,3 +23,7 @@ If for some reason you're getting a performance hit using chd try this instead:
 ```
 for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
 ```
+
+# PNGoo
+
+[PNGoo](https://pngquant.org/PNGoo.0.1.1.zip) is a lossy PNG compressor program. It can be used to compress or png files down with losing much quality. This is extremely useful when cutting down file sizes of cover art   
