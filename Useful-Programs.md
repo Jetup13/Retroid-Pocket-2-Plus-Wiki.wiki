@@ -10,7 +10,7 @@ CHD is a compressed file format. It can be used for various emulators and is qui
 
 [Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Extra/chdman.zip)
 
-Simply run this command or use the bat file included
+Simply place your bin/cue, gdi, or iso files into the same folder as CHDMan and run this command or use the bat file included
 
 > CUE/GDI/ISO to CHD (Standard)
 ```
