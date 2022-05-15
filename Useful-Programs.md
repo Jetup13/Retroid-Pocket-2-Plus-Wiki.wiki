@@ -19,7 +19,7 @@ for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd"
 
 If for some reason you're getting a performance hit using chd try this instead:
 
-> CUE/GDI to CHD (disabled LZMA)
+> CUE/GDI/ISO to CHD (disabled LZMA)
 ```
 for /r %%i in (*.cue, *.gdi, *.iso) do chdman createcd -i "%%i" -o "%%~ni.chd" -c cdzl,cdfl
 ```
