@@ -35,7 +35,7 @@ Commodore PLUS/4|xplus4-lr|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, pr
 Commodore VICE-20|VICE xvic-lr|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
 Doom|PRBoom-lr|.wad, .iwad, .pwad|
 DOS|DOSBox-core-lr, DOSBox-Pure-lr, DOSBox-SVN-lr|.dosz, .exe, .com, .bat, .conf, .cue, .zip|
-Fairchild ChannelIF|FreeChaF-lr|.bin, .rom, .chf, .zip|sl31253.bin and sl31254.bin and sl90025.bin
+Fairchild ChannelIF|FreeChaF-lr|.bin, .rom, .chf, .zip|sl31253.bin, sl31254.bin, sl90025.bin
 GCE Vectrex|VecX-lr|.vec, .zip, .7z
 Handheld Electronic|GW-lr|mgw|
 Java ME|SquirrelJME-lr|.jar, .sqc, .jam, .jad, .kjx|squirreljme.sqc
