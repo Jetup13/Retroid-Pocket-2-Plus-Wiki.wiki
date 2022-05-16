@@ -5,9 +5,8 @@ This is just simply a list of systems, emulators available, rom formats, and bio
 * This list is extremely incomplete
 * lr is short for Libretro or RetroArch cores
 * This doesn't take into account if the emulator even works on the Retroid Pocket 2 Plus
-* This guide is not meant for the Retroid Launcher recommended file formats. But anything highlighted is supported by the Retroid Launcher
 * Some Bios are optional 
-* Some Bios need to be in specially named folders
+* This list is not meant for the Retroid Launcher recommended file formats. But anything `highlighted` is supported by the Retroid Launcher
 
 System|Emulator|Rom format|Bios|
 :-----|:-------|:---------|:---|
