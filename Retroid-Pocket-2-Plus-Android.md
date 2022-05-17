@@ -37,7 +37,7 @@ Image|
 
 Early firmware had a screen noise issue. If you put your ear next to the screen while brightness is set to 20%~60% you can hear a faint hum. OTA update 1.8 fixed this issue
 
-To fix the noise: `Android Settings > Handheld Settings > Advanced > Control Screen Drive Noise > Remove Flicker`
+To fix the noise: `Android Settings > Handheld Settings > Advanced > Control Screen Drive Noise > Remove High Frequency Noise`
 
 Image|
 :---|
