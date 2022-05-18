@@ -23,6 +23,21 @@ The Retroid Pocket 2 Plus has two controller style: `Xbox` and `Retro`. If you e
 
 To set input style or check other input related options: `Android setting > Handheld Settings > Input`
 
+# Retroid Launcher
+
+The Retroid Launcher is one of two preinstalled frontend that you can use when loading up your Retroid Pocket 2 Plus.
+
+You can do the following in the Retroid Launcher:
+
+* Add systems, roms, and launch apps
+* Use Retroid's RetroArch/Standalone preconfigured setup
+
+Retroid Launcher Home|Add Systems|Game List View 1|Gamelist View 2|
+:--------------------|:----------|:---------------|:--------------|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/rlhome.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/rladdsystems.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/rlview1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/rlview2.png)
+
+To use Retroid's preconfigured RetroArch/Standalone setup:`Retroid Launcher System Screen > Setup`
+
 # Setup Wizard
 
 The setup wizard is a startup configuration tool This appears when you first load your Retroid Pocket 2 Plus. It gives you opens to install preloaded apps, connect to WiFi, enable Google Play services, ect.
