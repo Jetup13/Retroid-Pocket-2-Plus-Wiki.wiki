@@ -1,3 +1,11 @@
+# AOSP Launcher
+
+The AOSP Launcher is one of two preinstalled front-ends that you can use when loading up your Retroid Pocket 2 Plus. It's your typical Android launcher.
+
+AOSP Launcher|
+:------------|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/aosp.png)|
+
 # Game Assistant Widget (Touch Overlay)
 
 The Game Assistant is a multifunction tool that pops up when loading a game. It can be used for the following:
@@ -25,7 +33,7 @@ To set input style or check other input related options: `Android setting > Hand
 
 # Retroid Launcher
 
-The Retroid Launcher is one of two preinstalled frontend that you can use when loading up your Retroid Pocket 2 Plus.
+The Retroid Launcher is one of two preinstalled front-ends that you can use when loading up your Retroid Pocket 2 Plus.
 
 You can do the following in the Retroid Launcher:
 
