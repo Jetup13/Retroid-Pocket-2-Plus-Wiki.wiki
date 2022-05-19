@@ -1,0 +1,29 @@
+# Stadia
+
+Stadia is a cloud gaming service developed and operated by Google. It works perfectly fine on the Retroid Pocket 2 Plus. Be mindful of the missing buttons when selecting games (L3/R3 namely).
+
+<details>
+<summary>Images</summary>
+<br>
+
+Home|Gameplay
+:--:|:-------:|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/stadia1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/stadia2.png)
+
+</details>
+
+# Steam Link
+
+Steam Link is a software solution made by Valve Corporation for streaming Steam content from a personal computer or Steam Machine wirelessly to a mobile device. 
+
+IF your having issues streaming to your Retroid Pocket 2 Plus (such as instant disconnection) try enabling HEVC Video.
+
+<details>
+<summary>HEVC Video</summary>
+<br>
+
+Step 1|Step 2|Step 3|Step 4
+:-:|:-:|:-:|:-:|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink2.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink4.png)
+
+</details>
