@@ -1,3 +1,9 @@
+# Moonlight 
+
+[Moonlight](https://play.google.com/store/apps/details?id=com.limelight) streams games, programs, or your full desktop from an NVIDIA GameStream-compatible PC on your local network or the Internet using NVIDIA GeForce Experience.
+
+If your using an AMD gpu then install [Sunshine](https://github.com/loki-47-6F-64/sunshine/releases) on your PC instead.
+
 # Stadia
 
 Stadia is a cloud gaming service developed and operated by Google. It works perfectly fine on the Retroid Pocket 2 Plus. Be mindful of the missing buttons when selecting games (L3/R3 namely).
