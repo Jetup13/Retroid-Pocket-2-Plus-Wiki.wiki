@@ -16,7 +16,7 @@ Home|Gameplay
 
 Steam Link is a software solution made by Valve Corporation for streaming Steam content from a personal computer or Steam Machine wirelessly to a mobile device. 
 
-If your having issues streaming to your Retroid Pocket 2 Plus (such as instant disconnection) try enabling HEVC Video.
+If you're having issues streaming to your Retroid Pocket 2 Plus (such as instant disconnection) try enabling HEVC Video.
 
 <details>
 <summary>HEVC Video</summary>
