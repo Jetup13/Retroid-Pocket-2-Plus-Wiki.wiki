@@ -41,8 +41,8 @@ Step 1|Step 2|Step 3|Step 4
 You can use the touch screen overlay to add buttons (such as the missing L3/R3).
 
 1. Settings > Controller > Enable Touch Controller
-2. In-Game touch the `...` on the top left > touch `Layout Controls
-3. Drag and Drop to remove and add buttons on the screen. 
+2. In-Game touch the `...` on the top left > touch `Layout Controls` > Touch `Edit Layout`
+3. Drag and Drop with the touchscreen to remove and add buttons. 
 4. Touch the `...` again and touch `x` when finished
 
 Step 1|Step 2|Step 3|Step 4
