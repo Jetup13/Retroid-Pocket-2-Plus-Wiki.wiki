@@ -40,6 +40,8 @@ The Retroid Pocket 2 Plus has two controller style: `Xbox` and `Retro`. If you e
 
 To set input style or check other input related options: `Android setting > Handheld Settings > Input`
 
+To enable virtual mouse mode simply hold the Home button for 3 seconds. To disable hold the Home button again for 3 seconds
+
 # Retroid Launcher
 
 The Retroid Launcher is one of two preinstalled front-ends that you can use when loading up your Retroid Pocket 2 Plus.
