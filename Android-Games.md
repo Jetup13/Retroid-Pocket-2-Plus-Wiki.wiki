@@ -12,20 +12,42 @@ Touch|Controller was not supported and was touch only
 Title|Playable|Fixes|Input Style|Notes|
 :----|:-------:|:----|:----------|:----|
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩||Xbox|
-[Brawhlalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩||Xbox|Small text
+[Brawhlalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩||Xbox|Small text|
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟩||Xbox|
 [Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟩||Xbox|
 [Crazy Taxi Classic](https://play.google.com/store/apps/details?id=com.sega.CrazyTaxiplayhaven)|🟩||Touch|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|Options > Video > High Resolution|Xbox|
-[Downwell](https://play.google.com/store/apps/details?id=com.devolver.downwell_rerelease)|🟧||Touch|Vertical Only
+[Downwell](https://play.google.com/store/apps/details?id=com.devolver.downwell_rerelease)|🟧||Touch|Vertical Only|
 [Dragon Quest 1](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.dq1_gp)|🟧||Touch|Vertical Only|
 Fahrenheit (Indigo Prophecy)|🟥||N/A|Black Screen and De-listed
 [Fatal Fury Special](https://play.google.com/store/apps/details?id=com.snkplaymore.android012)|🟩||Touch|UI is off|
 [Final Fantasy 8 Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩||Xbox|UI scaling is off on some elements|
-[Final Fantasy 9](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩||Xbox/Touch|
+[Final Fantasy 9](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩||Xbox/Touch|Choppy FMV's|
 [Final Fantasy Tactics](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFT_en2)|🟩||Touch|
 [GAROU: MARK OF THE WOLVES](https://play.google.com/store/apps/details?id=com.snkplaymore.android013)|🟩||Xbox|Analog reads four directions|
-Grand Theft Auto 3|🟩|
-[Tomb Raider](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩||Xbox|
+[Grand Theft Auto 3](https://play.google.com/store/apps/details?id=com.rockstar.gta3)|🟩|Options > Draw Distance > 75%|Xbox|
+[Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩||Xbox|
+[Gris](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟥||Touch|
+[ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩||Xbox/Touch|Menus require touch|
+Jade Empire|🟥||N/A|Black Screen and De-listed|
+[Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩||Xbox|
+[Metal Slug](https://play.google.com/store/apps/details?id=com.dotemu.neogeo.mslug)|🟩||Xbox|
+[No Gravity - Space Combat Adventure](https://play.google.com/store/apps/details?id=com.realtechvr.nogravity)|🟩||Xbox|De-listed|
+[N.O.V.A Legacy](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftNOHM)|🟥||N/A|
+[Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Change Gamepad Mode to 2|Xbox|
+[Pascal's Wager](https://play.google.com/store/apps/details?id=com.tipsworks.android.pascalswager.google)|🟧||Xbox|Choppy
+[RPG Tears Revolude](https://play.google.com/store/apps/details?id=kemco.wws.revolude)|🟩||Xbox|
+[Star Wars Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩||Xbox|Small text
+[Tesla vs. Lovecraft](https://play.google.com/store/apps/details?id=com.the10tons.teslavslovecraft)|🟩||Xbox|
+[THE KING OF FIGHTERS `97](https://play.google.com/store/apps/details?id=com.snkplaymore.android001)|🟩|Set controller to Xperia|Xbox|Analog reads four directions|
+[THE KING OF FIGHTERS `98](https://play.google.com/store/apps/details?id=com.snkplaymore.android007)|🟩|Set controller to Google or Samsung|Xbox|Analog reads four directions|
+[The Deer God](https://play.google.com/store/apps/details?id=com.crescentmoongames.deergod)|🟧||Xbox|Never swipe in game or you'll lose analog control's)
+[The Ramp](https://play.google.com/store/apps/details?id=com.crescentmoongames.theramp)|🟩||Xbox|
+[The World Ends With You](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.subarashikikonosekai_solo)|🟩||Touch|
+[Titan Quest](https://play.google.com/store/apps/details?id=com.dotemu.titanquest)|🟩||Xbox|UI scaling is off on some elements|
+[Titan Quest: Legendary Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestedition)|🟩||Xbox|UI scaling is off on some elements|
+[Tomb Raider](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩||Xbox|De-listed|
+[VALKYRIE PROFILE: LENNETH](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.ValkyrieProfilew)|🟩||Xbox/Touch|Gamepad support is limited|
+[Vita Fighters](https://play.google.com/store/apps/details?id=com.Angrydevs.VitaFighters)|🟩||Xbox|
 
 
