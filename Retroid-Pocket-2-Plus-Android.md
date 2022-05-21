@@ -34,6 +34,10 @@ Widget (On Screen)|Opened|Disable/Enable|
 
 </details>
 
+# Hide images in gallery
+
+Tired of emulators creating tons of images in your picture gallery? Create a [.nomedia](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Extra/.nomedia) file. It will hide every image in the same folder (+ subfolders).
+
 # Input
 
 The Retroid Pocket 2 Plus has two controller style: `Xbox` and `Retro`. If you enjoy the A button (Right) as your select/accept then choose `Retro`. I'd recommend sticking with `Xbox` for game and app compatibility.
