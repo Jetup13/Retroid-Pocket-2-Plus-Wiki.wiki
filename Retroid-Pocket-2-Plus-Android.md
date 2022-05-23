@@ -105,6 +105,17 @@ Android Settings > Handheld Settings > Advanced > Control Screen Drive Noise > R
 
 </details>
 
+# Storage Paths
+
+If you're ever needing to type out your folder path on the device:
+
+Storage|Path|
+:------|:---|
+Internal Storage|**/storage/emulated/0**
+External micro SD Card|**/storage/sdcard0/**
+
+_External SD card can also appear as **/storage/xxxx-xxxx/** (x = random string of numbers). It's best to use **/storage/sdcard0/** in this case if your swapping out multiple mirco SD card._
+
 # Updater
 
 To update:`Android Settings > System > Updater`
