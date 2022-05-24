@@ -1,4 +1,4 @@
-# DuckStation
+# DuckStation Standalone
 
 > App Settings
 
