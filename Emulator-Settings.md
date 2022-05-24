@@ -45,4 +45,3 @@ Video Core|OpenGL
 Aspect Ratio|4:3
 Sound Engine|Legacy
 Sound Time Synchronization|Real Time
-
