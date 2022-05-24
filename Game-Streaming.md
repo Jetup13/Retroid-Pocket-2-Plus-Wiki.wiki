@@ -14,7 +14,7 @@ Stadia is a cloud gaming service developed and operated by Google. It works perf
 
 Home|Gameplay
 :--:|:-------:|
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/stadia1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/stadia2.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/stadia1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/stadia2.png)
 
 </details>
 
@@ -30,7 +30,7 @@ If you're having issues streaming to your Retroid Pocket 2 Plus (such as instant
 
 Step 1|Step 2|Step 3|Step 4
 :-:|:-:|:-:|:-:|
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink2.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlink4.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlink1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlink2.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlink3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlink4.png)
 
 </details>
 
@@ -47,6 +47,6 @@ You can use the touch screen overlay to add buttons (such as the missing L3/R3).
 
 Step 1|Step 2|Step 3|Step 4
 :-:|:-:|:-:|:-:|
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlinkvcontroller1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlinkvcontroller2.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlinkvcontroller3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Images/steamlinkvcontroller4.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlinkvcontroller1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlinkvcontroller2.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlinkvcontroller3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/steamlinkvcontroller4.png)
 
 </details>
