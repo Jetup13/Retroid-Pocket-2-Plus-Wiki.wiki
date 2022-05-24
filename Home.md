@@ -1,4 +1,4 @@
-Welcome to the Retroid Pocket 2 Plus FAQ/Wiki
+Welcome to the Retroid Pocket 2 Plus Wiki
 
 Please check the pages on the right hand side (bottom of page if on mobile).
 
