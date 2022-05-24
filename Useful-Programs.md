@@ -8,7 +8,7 @@ Simply Load Cue > File > Save As > (Don't change track modes) Ok
 
 CHD is a compressed file format. It can be used for various emulators and is quite useful to save on space. You can use CHDMan to convert your bin/cue, bin/gdi, or iso files to chd.
 
-[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/blob/main/Extra/chdman.zip)
+[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Extra/chdman.zip)
 
 Simply place your bin/cue, gdi, or iso files into the same folder as CHDMan and run this command or use the bat file included
 
