@@ -66,6 +66,7 @@ Retroid Launcher Home|Add Systems|Game List View 1|Gamelist View 2|
 </details>
 
 * _To use Retroid's preconfigured RetroArch/Standalone setup:`Retroid Launcher System Screen > Setup`_
+* _To add your own custom box art place your `.pngs` in the Internal storage `RP3Launcher\Emulations\systemname` folders or on the device long press the game and select "Box Cover"._
 
 # Setup Wizard
 
