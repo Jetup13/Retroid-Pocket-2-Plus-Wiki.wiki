@@ -30,6 +30,7 @@ Title|Playable|Fixes|Input Style|Notes|
 [EvoCreo](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩||Touch||
 Fahrenheit (Indigo Prophecy)|🟥||N/A|Black Screen and De-listed|
 [Fatal Fury Special](https://play.google.com/store/apps/details?id=com.snkplaymore.android012)|🟩||Touch|UI is off|
+Final Fantasy 4 (3D Remake)|🟩||Xbox|Amazon Appstore version used.
 [Final Fantasy 8 Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩||Xbox|UI scaling is off on some elements|
 [Final Fantasy 9](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩||Xbox/Touch|Choppy FMV's|
 [Final Fantasy Tactics WotL](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFT_en2)|🟩||Touch|
