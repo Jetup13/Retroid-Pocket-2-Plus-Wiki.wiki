@@ -20,13 +20,16 @@ Title|Playable|Fixes|Input Style|Notes|
 [Brawhlalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩||Xbox|Small text|
 [Bully Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟩||Xbox|
 [Chrono Trigger](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟩||Xbox|
+ChuChu Rocket|🟩||Touch|Amazon Appstore version used.
 [CorsixTH-Android](https://github.com/alanwoolley/CorsixTH-Android#download) (Theme Hospital)|🟩||Touch|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+Crazy Taxi|🟧||Xbox|Amazon Appstore version used.
 [Crazy Taxi Classic](https://play.google.com/store/apps/details?id=com.sega.CrazyTaxiplayhaven)|🟩||Xbox/Touch||
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|Options > Video > High Resolution|Xbox|
 [DevilutionX](https://github.com/diasurgical/devilutionX) (Diablo 1)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [DIII4A](https://github.com/glKarin/com.n0n3m4.diii4a) (Doom 3)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Downwell](https://play.google.com/store/apps/details?id=com.devolver.downwell_rerelease)|🟧||Touch|Vertical Only|
 [Dragon Quest 1](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.dq1_gp)|🟧||Touch|Vertical Only|
+DuckTales Remastered|🟩||Xbox|Amazon Appstore version used.
 [EvoCreo](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩||Touch||
 Fahrenheit (Indigo Prophecy)|🟥||N/A|Black Screen and De-listed|
 [Fatal Fury Special](https://play.google.com/store/apps/details?id=com.snkplaymore.android012)|🟩||Touch|UI is off|
@@ -51,6 +54,7 @@ Jet Set Radio|🟩||Xbox|Amazon Appstore version used. De-listed|
 [Oddworld Strangers Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|Change Gamepad Mode to 2|Xbox|
 [Open Lara](https://github.com/XProger/OpenLara) (Tomb Raider 1)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [OpenMW](https://github.com/xyzz/openmw-android/releases) (Morrowind)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+[Otherworld Legends](https://play.google.com/store/apps/details?id=com.chillyroom.zhmr.gp)|🟩||Xbox|
 [Pascal's Wager](https://play.google.com/store/apps/details?id=com.tipsworks.android.pascalswager.google)|🟧||Xbox|Choppy
 [RPG Tears Revolude](https://play.google.com/store/apps/details?id=kemco.wws.revolude)|🟩||Xbox|
 [RVGL](https://re-volt.io/downloads/game) (Re-Volt)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
