@@ -11,9 +11,9 @@ Frontend|Price|Notes|
 [Retroid Launcher](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/wiki/Retroid-Pocket-2-Plus-Android#retroid-launcher)|Free|Pre-Installed
 [RESET Collection](https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection)|$4.99
 
-# Daijisho
+# Daijishou
 
-Daijishō is a retro launcher that let you manage your retro games libraries.
+[Daijishō](https://github.com/magneticchen/Daijishou) is a retro launcher that let you manage your retro games libraries.
 
 <details>
 <summary>Preview Images</summary>
@@ -36,7 +36,7 @@ Daijishō is a retro launcher that let you manage your retro games libraries.
 </details>
 
 <details>
-<summary>How to change emulator</summary>
+<summary>How to change default emulator</summary>
 <br>
 
 1. On the `Platforms` tab select the pen icon > Player Settings drop down
