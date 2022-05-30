@@ -84,3 +84,11 @@ Jet Set Radio|🟩||Xbox|Amazon Appstore version used. De-listed|
 [Ys Chronicles 1](https://play.google.com/store/apps/details?id=com.dotemu.ys1x)|🟩||Xbox|Analog controls is sensitive|
 Wayward Souls|🟥||N/A|Amazon Appstore version used. Failed connection to Amazon server|
 [Xash3D-FWGS](https://github.com/FWGS/xash3d-fwgs/releases) (Half Life)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+
+
+
+_If you would like to add a game to the list submit an issue and follow this format_:
+
+```
+Game Name|🟩🟧🟥|Fixes|Input Method used and/or needed|Notes
+```
