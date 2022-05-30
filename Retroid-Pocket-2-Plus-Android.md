@@ -23,7 +23,7 @@ The Game Assistant is a multifunction tool that pops up when loading a game. It 
 * Screenshot
 * Record
 
-To turn off the Game Assistant widget simply `swipe the top the top of your screen > tap the game controller icon (Floating Icon)`
+To turn off the Game Assistant widget simply `swipe the top of your screen > tap the game controller icon (Floating Icon)`
 <details>
 <summary>Game Assistant Images</summary>
 <br>
