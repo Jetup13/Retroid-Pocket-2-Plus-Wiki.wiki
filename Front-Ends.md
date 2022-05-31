@@ -56,3 +56,20 @@ Frontend|Price|Notes|
 2. `Custom Player` On > Use Drop-down > `Save`
 
 </details>
+
+# Launch Commands
+
+* Unfinished
+
+<details>
+<summary>RetroArch AArch64</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Package|com.retroarch.aarch64
+Activity|com.retroarch/.browser.retroactivity.RetroActivityFuture
+RetroArch Core|corename_libretro_android.so
+Rom path key|ROM
+
+</details>
