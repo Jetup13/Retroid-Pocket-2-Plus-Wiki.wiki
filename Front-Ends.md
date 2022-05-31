@@ -74,7 +74,7 @@ Package|xyz.aethersx2.android
 Activity|xyz.aethersx2.android.EmulationActivity
 RetroArch Core|
 Rom path key|bootPath
-Data Type|
+Data Type|`*/*`
 
 </details>
 
