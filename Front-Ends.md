@@ -57,9 +57,131 @@ Frontend|Price|Notes|
 
 </details>
 
-# Launch Commands
+# Launch Commands for Retroid Launcher
 
+* These are launch commands for the Retroid Launcher. 
+* To add: Retroid Launcher > Game list > Edit > New
 * Unfinished
+
+<details>
+<summary>AetherSX2 (PS2)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|AetherSX2
+Package|xyz.aethersx2.android
+Activity|xyz.aethersx2.android.EmulationActivity
+RetroArch Core|
+Rom path key|bootPath
+Data Type|
+
+</details>
+
+<details>
+<summary>DuckStation Standalone (PS1)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|DuckStation
+Package|com.github.stenzek.duckstation
+Activity|com.github.stenzek.duckstation.EmulationActivity
+RetroArch Core|
+Rom path key|bootPath
+Data Type|
+
+</details>
+
+<details>
+<summary>ePSXe (PS1)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|ePSXe
+Package|com.epsxe.ePSXe
+Activity|com.epsxe.ePSXe.ePSXe
+RetroArch Core|
+Rom path key|com.epsxe.ePSXe.isoName
+Data Type|
+
+</details>
+
+<details>
+<summary>FPSE (PS1)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|FPSE
+Package|com.emulator.fpse
+Activity|com.emulator.fpse.Main
+RetroArch Core|
+Rom path key|path
+Data Type|`*/*`
+
+</details>
+
+<details>
+<summary>FPSE64 (PS1)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|FPSE64
+Package|com.emulator.fpse64
+Activity|com.emulator.fpse64.Main
+RetroArch Core|
+Rom path key|path
+Data Type|`*/*`
+
+</details>
+
+<details>
+<summary>My Boy! (GBA)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|My Boy!
+Package|com.fastemulator.gba
+Activity|com.fastemulator.gba.EmulatorActivity
+RetroArch Core|
+Rom path key|
+Data Type|application/x-gbc-rom
+
+</details>
+
+<details>
+<summary>RetroArch</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|RetroArch (Core Name)
+Package|com.retroarch
+Activity|com.retroarch.browser.retroactivity.RetroActivityFuture
+RetroArch Core|corename_libretro_android.so
+Rom path key|ROM
+Data type|
+
+</details>
+
+<details>
+<summary>RetroArch 32bit</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|RetroArch 32bit (Core Name)
+Package|com.retroarch.32bit
+Activity|com.retroarch.browser.retroactivity.RetroActivityFuture
+RetroArch Core|corename_libretro_android.so
+Rom path key|ROM
+Data type|
+
+</details>
 
 <details>
 <summary>RetroArch AArch64</summary>
@@ -67,9 +189,41 @@ Frontend|Price|Notes|
 
 Option|Command/Input
 :-----|:-----------
+Name|RetroArch AArch 64 (Core Name)
 Package|com.retroarch.aarch64
-Activity|com.retroarch/.browser.retroactivity.RetroActivityFuture
+Activity|com.retroarch.browser.retroactivity.RetroActivityFuture
 RetroArch Core|corename_libretro_android.so
 Rom path key|ROM
+
+Data type|
+</details>
+
+<details>
+<summary>Yaba Sanshiro 2 (Saturn)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Yaba Sanshiro 2
+Package|org.devmiyax.yabasanshioro2
+Activity|org.uoyabause.android.Yabause
+RetroArch Core|
+Rom path key|org.uoyabause.android.FileNameEx
+Data Type|
+
+</details>
+
+<details>
+<summary>Yaba Sanshiro 2 Pro (Saturn)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Yaba Sanshiro 2 Pro
+Package|org.devmiyax.yabasanshioro2.pro
+Activity|org.uoyabause.android.Yabause
+RetroArch Core|
+Rom path key|org.uoyabause.android.FileNameEx
+Data Type|
 
 </details>
