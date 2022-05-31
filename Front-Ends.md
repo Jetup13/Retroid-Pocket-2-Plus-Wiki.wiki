@@ -66,6 +66,10 @@ Frontend|Price|Notes|
 * Unfinished
 
 <details>
+<summary>Retroid Launcher Commands Dropdown</summary>
+<br>
+
+<details>
 <summary>AetherSX2 (PS2)</summary>
 <br>
 
@@ -318,5 +322,7 @@ Activity|org.uoyabause.android.Yabause
 RetroArch Core|
 Rom path key|org.uoyabause.android.FileNameEx
 Data Type|
+
+</details>
 
 </details>
