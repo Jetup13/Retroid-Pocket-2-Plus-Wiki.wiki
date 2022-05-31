@@ -79,6 +79,52 @@ Data Type|
 </details>
 
 <details>
+<summary>Dolphin (GC/Wii)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Dolphin
+Package|org.dolphinemu.dolphinemu
+Activity|org.dolphinemu.dolphinemu.ui.main.MainActivity
+RetroArch Core|
+Rom path key|AutoStartFile
+Data Type|
+
+</details>
+
+<details>
+<summary>Dolphin MMJ (GC/Wii)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Dolphin MMJ
+Package|org.mm.j
+Activity|org.dolphinemu.dolphinemu.ui.main.MainActivity
+RetroArch Core|
+Rom path key|AutoStartFile
+Data Type|
+
+</details>
+
+<details>
+<summary>Dolphin MMJR2 (GC/Wii)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Dolphin MMJR2
+Package|org.dolphinemu.handheld
+Activity|org.dolphinemu.dolphinemu.ui.main.MainActivity
+RetroArch Core|
+Rom path key|AutoStartFile
+Data Type|
+
+</details>
+
+
+<details>
 <summary>DuckStation Standalone (PS1)</summary>
 <br>
 
@@ -139,17 +185,62 @@ Data Type|`*/*`
 </details>
 
 <details>
-<summary>My Boy! (GBA)</summary>
+<summary>My Boy! Free (GBA)</summary>
 <br>
 
 Option|Command/Input
 :-----|:-----------
-Name|My Boy!
+Name|My Boy! Free
+Package|com.fastemulator.gbafree
+Activity|com.fastemulator.gba.EmulatorActivity
+RetroArch Core|
+Rom path key|
+Data Type|application/x-gbc-rom
+
+</details>
+
+<details>
+<summary>My Boy! Pro (GBA)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|My Boy! Pro
 Package|com.fastemulator.gba
 Activity|com.fastemulator.gba.EmulatorActivity
 RetroArch Core|
 Rom path key|
 Data Type|application/x-gbc-rom
+
+</details>
+
+<details>
+<summary>Pizza Boy Basic (GBA)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Pizza Boy Pro
+Package|it.dbtecno.pizzaboygba
+Activity|it.dbtecno.pizzaboygba.MainActivity
+RetroArch Core|
+Rom path key|rom_uri
+Data Type|
+
+</details>
+
+<details>
+<summary>Pizza Boy Pro (GBA)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Pizza Boy Pro
+Package|it.dbtecno.pizzaboygbapro
+Activity|it.dbtecno.pizzaboygbapro.MainActivity
+RetroArch Core|
+Rom path key|rom_uri
+Data Type|
 
 </details>
 
