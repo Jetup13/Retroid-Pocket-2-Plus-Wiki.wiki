@@ -16,6 +16,7 @@ Title|Playable|Fixes|Input Style|Notes|
 :----|:-------:|:----|:----------|:----|
 [Alien Blackout](https://play.google.com/store/apps/details?id=com.D3Go.mendel)|🟩||Touch|
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩||Xbox/Touch|
+[Asphalt 8](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA8HM)|🟩||Xbox|Can get choppy
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩||Xbox|
 [Bards Tale](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩||Xbox|
 [Brawhlalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩||Xbox|Small text|
@@ -46,6 +47,7 @@ Final Fantasy 4 (3D Remake)|🟩||Xbox|Amazon Appstore version used.
 Grand Theft Auto San Andreas|🟥||N/A|Amazon Appstore version used.|
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩||Xbox|
 [Gris](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟥||Touch|
+[Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Leave autofire on|Xbox/Touch|LT/RT don't work
 [Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩||V.mouse/Touch||
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩||Xbox/Touch|Menus require touch|
 Jade Empire|🟥||N/A|Black Screen and De-listed|
