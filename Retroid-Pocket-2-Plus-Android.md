@@ -122,7 +122,8 @@ Storage|Path|
 Internal Storage|**/storage/emulated/0**
 External micro SD Card|**/storage/sdcard0/**
 
-_External SD card can also appear as **/storage/xxxx-xxxx/** (x = random string of numbers). It's best to use **/storage/sdcard0/** in this case if your swapping out multiple mirco SD card._
+* _External SD card can also appear as **/storage/xxxx-xxxx/** (x = random string of numbers). It's best to use **/storage/sdcard0/** in this case if your swapping out multiple mirco SD card._
+* _When switching portable storages to another micro sd card, make sure to re-add the path as the **/storage/xxxx-xxxx/** has changed._
 
 # Updater
 
