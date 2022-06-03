@@ -87,7 +87,7 @@ Jet Set Radio|🟩||Xbox|Amazon Appstore version used. De-listed|
 [Vita Fighters](https://play.google.com/store/apps/details?id=com.Angrydevs.VitaFighters)|🟩||Xbox|
 [White Day: A Labyrinth Named School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|Settings > Gamepade Mode (beta)|Xbox/Touch|
 [Ys Chronicles 1](https://play.google.com/store/apps/details?id=com.dotemu.ys1x)|🟩||Xbox|Analog controls is sensitive|
-Wayward Souls|🟥||N/A|Amazon Appstore version used. Failed connection to Amazon server|
+Wayward Souls|🟩||Xbox/Touch|Amazon Appstore version used. Use Amazon Fix|
 [Xash3D-FWGS](https://github.com/FWGS/xash3d-fwgs/releases) (Half Life)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 
 
@@ -97,3 +97,12 @@ _If you would like to add a game to the list submit an issue and follow this for
 ```
 Game Name|🟩🟧🟥|Fixes|Input Method used and/or needed|Notes
 ```
+
+# Amazon App Store
+
+Retroid Pocket 2 Plus is seemingly killing background processes that are needed to connect to Amazons servers (GameCircle).
+
+If using the Amazon App Store make sure to do the following so you won't get pesky connection failed errors:
+
+* Whitelist the Amazon App Store: Android Settings > Handheld Settings > Advanced > Whitelist Application > Select Amazon App Store
+* Leave Amazon App Store open while playing game
