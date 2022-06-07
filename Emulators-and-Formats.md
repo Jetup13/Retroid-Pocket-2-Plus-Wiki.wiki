@@ -12,16 +12,16 @@ System|Emulator|Rom format|Bios|
 :-----|:-------|:---------|:---|
 3DO Interactive Multiplayer|Opera-lr|.iso, .chd, .bin/.cue|_**Required:**_ panafz1.bin, panafz10.bin, panafz10-norsa.bin, panafz10e-anvil.bin, panafz10e-anvil-norsa.bin, panafz1j.bin, panafz1j-norsa.bin, goldstar.bin, sanyotry.bin, 3do_arcade_saot.bin
 Amstrad CPC|andcpc, Caprice32-lr, CPCDroid, Droid-CPC|.cpc, .dsk, .zip, .7z|
-Arcade|Final Burn Neo-lr, Final Burn Alpha-lr, Flycast-lr, MAME-current-lr, MAME 2000-lr, MAME 2003 Midway-lr, MAME 2003-lr, MAME 2010-lr|.zip|_**Various Required**_ 
+Arcade|Final Burn Neo-lr, Final Burn Alpha-lr, Flycast-lr, MAME-current-lr, MAME 2000-lr, MAME 2003 Midway-lr, MAME 2003-lr, MAME 2010-lr|`.zip`|_**Various Required**_ 
 Arduboy|arduous-lr|.hex|
 Atari 2600|Stella-lr, Stella 2014-lr|.a26, .bin, .zip, .7z|
 Atari 5200|a5200-lr, Atari800-lr|.a52, .bin, .zip, .7z|_**Required:**_ 5200.rom, ATARIBAS.ROM
 Atari 7800|ProSystem-lr|.a78, .zip|_**Required:**_ 7800 BIOS (U).rom
 Atari Jaguar|Virtual Jaguar-lr| .j64, .jag, .rom, .abs, .cof, .bin, .prg|
-Atari Lynx|Beetle Lynx-lr, Handy-lr|.7z, .lnx, .zip|_**Required:**_ lynxboot.img
+Atari Lynx|Beetle Lynx-lr, Handy-lr|.7z, `.lnx`, `.zip`|_**Required:**_ lynxboot.img
 Atari ST/STE/TT/Falcon|Hatari-lr|.st, .msa, .stx, .dim, .ipf, .zip|_**Required:**_ tos.img
-Bandai WonderSwan|Beetle Cygne-lr|.ws, .pc2, .zip, .7z|
-Bandai WonderSwan Color|Beetle Cygne-lr|.ws2, .pc2, .zip, .7z|
+Bandai WonderSwan|Beetle Cygne-lr|`.ws`, .pc2, `.zip`, .7z|
+Bandai WonderSwan Color|Beetle Cygne-lr|`.ws2`, .pc2, `.zip`, .7z|
 Chai Love|Chai Love-lr|.chai, .chailove|
 CHIP-8/S-CHIP/XO-CHIP|JAXE-lr|.ch8, .sc8, .xo8|
 Coleco Vision|blueMSX-lr, Gearcoleco|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z|_**Required:**_ coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -48,7 +48,7 @@ Mattel Intellivision|FreeIntv-lr|.bin, .int, .zip, .7z|_**Required:**_ exec.bin,
 Mega Duck/Cougar Boy|SameDuck-lr|.bin, .zip, .7z|
 MSX|blueMSX-lr, fMSX-lr|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
 MSX2|blueMSX-lr, fMSX-lr|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
-NEC PC Engine|Beetle PCE Fast-lr, Beetle SuperGrafx-lr|.pce, .chd, .zip, .7z|
+NEC PC Engine|Beetle PCE Fast-lr, Beetle SuperGrafx-lr|`.pce`, .chd, `.zip`, .7z|
 NEC PC Engine CD|Beetle PCE-lr,Beetle PCE Fast-lr|.pce, .ccd, .iso, .img, .chd, .cue|_**Required:**_ syscard3.pce _**Optional:**_ gexpress.pce, syscard1.pce, syscard2.pce
 NEC PC-8800|QUASI88-lr|.d88, .u88, .m3u|_**Required:**_ [bios](https://docs.libretro.com/library/quasi88/#bios)
 NEC PC-98|Neko Project II Kai-lr, Neko Project II-lr|.d88, .fdi, .hdi, .zip|_**Required:**_ [bios](https://docs.libretro.com/library/neko_project_ii_kai/#bios)
@@ -56,14 +56,14 @@ NEC PC-FX|Beetle PC-FX-lr|.chd, .zip, .cue, .ccd, .toc|_**Required:**_ pcfx.rom
 Nintendo 3DS|Citra, Citra Enhanced, Citra MMJ|`.3ds`, .3dsx|
 Nintendo 64|M64Plus FZ, Mupen64Plus-Next GLES3-lr, ParaLLEI-lr|`.z64`, `.n64`, .v64, .zip|
 Nintendo DS|DeSmuME-lr, DeSmuME 2015-lr, Drastic, melonDS, noods, melonDS-lr|`.nds`, .zip|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
-Nintendo Entertainment System|FCEUmm-lr, Messen-lr, Nestopia UE-lr, QuickNES-lr|`.nes`, .zip, .7z|
-Nintendo GameBoy Advance|gpSP-lr, mGBA-lr, Pizza Boy GBA, VBA Next-lr, VBA-M-lr|`.gba`, .zip, .7z|_**Optional:**_ gba_bios.bin
-Nintendo GameBoy|Gambatte-lr, Gearboy-lr, mGBA-lr, TGB Dual-lr, VBA-M-lr|`.gb`, .gbc, .dmg, .zip, .7z|_**Optional:**_ gb_bios.bin, sgb_bios.bin
-Nintendo GameBoy Color|Gambatte-lr, Gearboy-lr, mGBA-lr, TGB Dual-lr, VBA-M-lr|`.gbc`, .gb, .dmg, .zip, .7z|_**Optional:**_ gbc_bios.bin, sgb_bios.bin
+Nintendo Entertainment System|FCEUmm-lr, Messen-lr, Nestopia UE-lr, QuickNES-lr|`.nes`, `.zip`, .7z|
+Nintendo GameBoy Advance|gpSP-lr, mGBA-lr, Pizza Boy GBA, VBA Next-lr, VBA-M-lr|`.gba`, `.zip`, .7z|_**Optional:**_ gba_bios.bin
+Nintendo GameBoy|Gambatte-lr, Gearboy-lr, mGBA-lr, TGB Dual-lr, VBA-M-lr|`.gb`, .gbc, .dmg, `.zip`, .7z|_**Optional:**_ gb_bios.bin, sgb_bios.bin
+Nintendo GameBoy Color|Gambatte-lr, Gearboy-lr, mGBA-lr, TGB Dual-lr, VBA-M-lr|`.gbc`, .gb, .dmg, `.zip`, .7z|_**Optional:**_ gbc_bios.bin, sgb_bios.bin
 Nintendo Gamecube|Dolphin, Dolphin MMJ, Dolphin MMJR|`.iso`, `.gcz`, .rvz, .nkit|
 Nintendo Pokemon Mini|PokeMini-lr|.min, .zip|_**Optional:**_ bios.min
-Nintendo SNES|Beetle Supafraust-lr, bsnes-lr, bsnes-mercury (Balanced)-lr, bsnes-mercury (Performance)-lr, Snes9x 2002-lr, Snes9x 2005-lr, Snes9x 2005 Plus-lr, Snes9x 2010-lr|`.smc`, .sfc, .zip, .7z|
-Nintendo Virtual Boy|Beetle VB-lr|.vb, .vboy, .zip, .7z|
+Nintendo SNES|Beetle Supafraust-lr, bsnes-lr, bsnes-mercury (Balanced)-lr, bsnes-mercury (Performance)-lr, Snes9x 2002-lr, Snes9x 2005-lr, Snes9x 2005 Plus-lr, Snes9x 2010-lr|`.smc`, .sfc, `.zip`, .7z|
+Nintendo Virtual Boy|Beetle VB-lr|.vb, .vboy, `.zip`, .7z|
 Nintendo Wii|Dolphin, Dolphin MMJ, Dolphin MMJR|`.iso`, .rvz, .nkit|
 Oberon RISC Emulator|Oberon RISC Emulator-lr|.dsk|
 Palm OS|Mu-lr|.prc, .pqa, .img, .pdb|_**Required:**_ palmos41-en-m515.rom
@@ -71,12 +71,12 @@ Philips CDi|SAME CDi-lr|.chd, .iso|_**Required:**_ cdimono1.zip, cdimono2.zip, c
 Pico-8|P8 Player, Retro8-lr|.png, .p8
 RPG Maker 2000/2003|EasyRPG-lr|.ldb, .zip, .easyrpg|
 ScummVM|ScummVM, ScummVM-lr|.zip, .scummvm|
-Sega 32X|PicoDrive-lr|.32x, .7z, .bin, .md, .smd, .zip|
-Sega CD/Mega CD|Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|.chd, .bin/cue|_**Required:**_ bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
+Sega 32X|PicoDrive-lr|`.32x`, .7z, .bin, .md, .smd, `.zip`|
+Sega CD/Mega CD|Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|`.chd`, .bin/cue|_**Required:**_ bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
 Sega Dreamcast|Flycast, Flycast-lr, Redream|`.chd`, .bin/.cue, .bin/.gdi, .bin/cdi|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
-Sega Game Gear|Gearsystem-lr, Genesis Plus GX-lr|`.gg`, .bin, .zip, .7z|_**Optional:**_ bios.gg
-Sega Genesis/MegaDrive|Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|`.md`, .68k, .mdx, .sgd, .smd, .gen, .bin, .zip, .7z|_**Optional:**_ bios_MD.bin
-Sega Master System|Gearsystem-lr, Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|.7z, .bin, .sms, .zip|_**Optional:**_ bios_E.sms, bios_U.sms, bios_J.sms
+Sega Game Gear|Gearsystem-lr, Genesis Plus GX-lr|`.gg`, .bin, `.zip`, .7z|_**Optional:**_ bios.gg
+Sega Genesis/MegaDrive|Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|`.md`, .68k, .mdx, .sgd, .smd, .gen, .bin, `.zip`, .7z|_**Optional:**_ bios_MD.bin
+Sega Master System|Gearsystem-lr, Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|.7z, .bin, `.sms`, `.zip`|_**Optional:**_ bios_E.sms, bios_U.sms, bios_J.sms
 Sega Saturn|Beetle Saturn-lr, YabaSanshiro, YabSanshiro-lr, Yabause-lr|`.chd`, .iso, .bin/.cue|_**Required for Beetle-Saturn:**_ sega_101.bin, mpr-17933.bin, mpr-18811-mx.ic1, mpr-19367-mx.ic1 _**Optional:**_ saturn_bios.bin
 Sega SG-1000|Gearsystem-lr, Genesis Plus GX-lr, Genesis Plus GX Wide-lr, blueMSX-lr|.7z, .bin, .sg, .zip|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
 Sega VMU|VeMUlator-lr|.vms, .bin|
