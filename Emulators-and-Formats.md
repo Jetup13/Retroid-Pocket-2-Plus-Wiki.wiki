@@ -55,7 +55,7 @@ NEC PC-98|Neko Project II Kai-lr, Neko Project II-lr|.d88, .fdi, .hdi, .zip|_**R
 NEC PC-FX|Beetle PC-FX-lr|.chd, .zip, .cue, .ccd, .toc|_**Required:**_ pcfx.rom
 Nintendo 3DS|Citra, Citra Enhanced, Citra MMJ|`.3ds`, .3dsx|
 Nintendo 64|M64Plus FZ, Mupen64Plus-Next GLES3-lr, ParaLLEI-lr|`.z64`, `.n64`, .v64, .zip|
-Nintendo DS|DeSmuME-lr, DeSmuME 2015-lr, Drastic, melonDS, noods, melonDS-lr|`.nds`, .zip|_**Required for MelonDS or DeSmuME:**_nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
+Nintendo DS|DeSmuME-lr, DeSmuME 2015-lr, Drastic, melonDS, noods, melonDS-lr|`.nds`, .zip|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
 Nintendo Entertainment System|FCEUmm-lr, Messen-lr, Nestopia UE-lr, QuickNES-lr|`.nes`, .zip, .7z|
 Nintendo GameBoy Advance|gpSP-lr, mGBA-lr, Pizza Boy GBA, VBA Next-lr, VBA-M-lr|`.gba`, .zip, .7z|_**Optional:**_ gba_bios.bin
 Nintendo GameBoy|Gambatte-lr, Gearboy-lr, mGBA-lr, TGB Dual-lr, VBA-M-lr|`.gb`, .gbc, .dmg, .zip, .7z|_**Optional:**_ gb_bios.bin, sgb_bios.bin
