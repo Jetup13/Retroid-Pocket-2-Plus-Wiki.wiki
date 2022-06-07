@@ -5,10 +5,10 @@ This is just simply a list of systems, emulators available, rom formats, and bio
 * This list is extremely incomplete
 * lr is short for Libretro or RetroArch cores
 * This doesn't take into account if the emulator even works on the Retroid Pocket 2 Plus
-* Some Bios are optional 
+* Some BIOS are optional 
 * This list is not meant for the Retroid Launcher recommended file formats. But anything `highlighted` is supported by the Retroid Launcher
 
-System|Emulator|Rom format|Bios|
+System|Emulator|Rom format|BIOS|
 :-----|:-------|:---------|:---|
 3DO Interactive Multiplayer|Opera-lr|.iso, .chd, .bin/.cue|_**Required:**_ panafz1.bin, panafz10.bin, panafz10-norsa.bin, panafz10e-anvil.bin, panafz10e-anvil-norsa.bin, panafz1j.bin, panafz1j-norsa.bin, goldstar.bin, sanyotry.bin, 3do_arcade_saot.bin
 Amstrad CPC|andcpc, Caprice32-lr, CPCDroid, Droid-CPC|.cpc, .dsk, .zip, .7z|
@@ -97,11 +97,11 @@ WASM-4|WASM4-lr|.wasm|
 Watara Supervision|Potator-lr|.bin, .sv|
 Wolfenstein 3D|ECWolf-lr|.wl6, .n3d, .sod, .sdm, .wl1, .pk3, .exe|_**Required:**_ ecwolf.pk3
 
-# Bios folders (RetroArch)
+# BIOS folders (RetroArch)
 
 Some RetroArch cores need bios in folders to be read
 
-* Place your bios into `Internal shared storage\RetroArch\system\`
+* Place your BIOS into `Internal shared storage\RetroArch\system\`
 
 Core|Folder Name|Files|
 :-----|:-----|:---|
