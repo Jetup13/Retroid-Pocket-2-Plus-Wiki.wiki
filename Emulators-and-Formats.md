@@ -25,7 +25,8 @@ Bandai WonderSwan Color|Beetle Cygne-lr|`.ws2`, .pc2, `.zip`, .7z|
 Chai Love|Chai Love-lr|.chai, .chailove|
 CHIP-8/S-CHIP/XO-CHIP|JAXE-lr|.ch8, .sc8, .xo8|
 Coleco Vision|blueMSX-lr, Gearcoleco|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z|_**Required:**_ coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
-Commodore Amiga|PUAE 2021-lr, PUAE-lr|
+Commodore Amiga|PUAE 2021-lr, PUAE-lr|.adf, .hdf, .lha, .zip|_**Required:**_ kick33180.A500, kick34005.A500, kick40068.A1200
+Commodore Amiga CD32|PUAE 2021-lr, PUAE-lr|.cue, .ccd, .chd, .lha, .nrg, .mds, .iso. .m3u|_**Required:**_ kick34005.A500, kick40063.A600, kick40068.A1200
 Commodore C128|VICE x128-lr|.d64, .d71, .d80, .d81, .d82, .g64, .g41, .x64, .t64, .tap, .prg, .p00, .crt, .bin, .zip, .gz, .d6z, .d7z, .d8z, .g6z, .g4z, .x6z, .cmd, .m3u, .vsf, .nib, .nbz|_**Required:**_ JiffyDOS_C128.bin, JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
 Commodore C64|Frodo-lr, VICE x64 fast-lr, VICE x64sc accurate-lr|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
 Commodore C64 SuperCPU|VICE xscpu64-lr|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|_**Required:**_ JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
