@@ -71,6 +71,7 @@ Palm OS|Mu-lr|.prc, .pqa, .img, .pdb|_**Required:**_ palmos41-en-m515.rom
 Philips CDi|SAME CDi-lr|.chd, .iso|_**Required:**_ cdimono1.zip, cdimono2.zip, cdibios.zip
 Pico-8|P8 Player, Retro8-lr|.png, .p8
 RPG Maker 2000/2003|EasyRPG-lr|.ldb, .zip, .easyrpg|
+Sammy Atomiswave|Flycast-lr, Redream|.chd, .ist, .bin, .zip|_**Required:**_ awbios.zip
 ScummVM|ScummVM, ScummVM-lr|.zip, .scummvm|
 Sega 32X|PicoDrive-lr|`.32x`, .7z, .bin, .md, .smd, `.zip`|
 Sega CD/Mega CD|Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|`.chd`, .bin/cue|_**Required:**_ bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
@@ -78,6 +79,8 @@ Sega Dreamcast|Flycast, Flycast-lr, Redream|`.chd`, .bin/.cue, .bin/.gdi, .bin/c
 Sega Game Gear|Gearsystem-lr, Genesis Plus GX-lr|`.gg`, .bin, `.zip`, .7z|_**Optional:**_ bios.gg
 Sega Genesis/MegaDrive|Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|`.md`, .68k, .mdx, .sgd, .smd, .gen, .bin, `.zip`, .7z|_**Optional:**_ bios_MD.bin
 Sega Master System|Gearsystem-lr, Genesis Plus GX-lr, Genesis Plus GX Wide-lr, PicoDrive-lr|.7z, .bin, `.sms`, `.zip`|_**Optional:**_ bios_E.sms, bios_U.sms, bios_J.sms
+Sega Naomi|Flycast, Flycast-lr|.dat, .ist, .bin, .chd/.zip|_**Required:**_ naomi.zip, hod2bios.zip, f355dlx.zip, f355bios.zip, airlbios.zip
+Sega Naomi 2|Flycast, Flycast-lr|.chd/.zip|_**Required:**_ naomi2.zip
 Sega Saturn|Beetle Saturn-lr, YabaSanshiro, YabSanshiro-lr, Yabause-lr|`.chd`, .iso, .bin/.cue|_**Required for Beetle-Saturn:**_ sega_101.bin, mpr-17933.bin, mpr-18811-mx.ic1, mpr-19367-mx.ic1 _**Optional:**_ saturn_bios.bin
 Sega SG-1000|Gearsystem-lr, Genesis Plus GX-lr, Genesis Plus GX Wide-lr, blueMSX-lr|.7z, .bin, .sg, .zip|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
 Sega VMU|VeMUlator-lr|.vms, .bin|
