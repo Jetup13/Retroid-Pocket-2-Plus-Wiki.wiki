@@ -18,7 +18,7 @@ Title|Console|Genre|Developer|
 [Cookies Bakery](https://leafthief.itch.io/cookies-bakery)|Game Boy|Simulation|[leafthief](https://leafthief.itch.io/)
 [Deep Forest](https://small.itch.io/deep-forest)|Game Boy|Puzzle|[Kevin Trepanier](https://small.itch.io/)
 [Do I Pass?](https://taylormccue.itch.io/do-i-pass)|Game Boy|Visual Novel|[Taylor McCue](https://taylormccue.itch.io/)
-[Don't Forget About Me](https://suitntie22.itch.io/dont-forget-about-me)|Game Boy|Action RPG|[suitntie22](
+[Don't Forget About Me](https://suitntie22.itch.io/dont-forget-about-me)|Game Boy|Action RPG|[suitntie22](https://suitntie22.itch.io/)
 [Duck Marines](https://tangramgames.itch.io/duckmarines)|Love|Puzzle|[Tangram Games](https://tangramgames.dk/)
 [Hyperbeatz](https://mysticalwheelbarrow.itch.io/hyperbeatz)|NES|Rhythm|[Mystical Wheelbarrow](https://mysticalwheelbarrow.itch.io/)
 [If](https://neuromage.itch.io/if)|Game Boy|RPG|[Neuromage Studio](https://neuromage.itch.io/)
