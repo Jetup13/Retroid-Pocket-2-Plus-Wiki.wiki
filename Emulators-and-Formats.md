@@ -70,7 +70,8 @@ Oberon RISC Emulator|Oberon RISC Emulator-lr|.dsk|
 Palm OS|Mu-lr|.prc, .pqa, .img, .pdb|_**Required:**_ palmos41-en-m515.rom
 Philips CDi|SAME CDi-lr|.chd, .iso|_**Required:**_ cdimono1.zip, cdimono2.zip, cdibios.zip
 Pico-8|P8 Player, Retro8-lr|.png, .p8
-RPG Maker 2000/2003|EasyRPG-lr|.ldb, .zip, .easyrpg|
+RPG Maker 2000/2003|EasyRPG, EasyRPG-lr|.ldb, .zip, .easyrpg|
+RPG Maker XP/VX/VA/MV|Neko RPGXP Player, Joiplay|various|
 Sammy Atomiswave|Flycast-lr, Redream|.chd, .ist, .bin, .zip|_**Required:**_ awbios.zip
 ScummVM|ScummVM, ScummVM-lr|.zip, .scummvm|
 Sega 32X|PicoDrive-lr|`.32x`, .7z, .bin, .md, .smd, `.zip`|
