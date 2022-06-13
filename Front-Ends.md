@@ -23,7 +23,9 @@ Frontend|Price|Notes|
 <summary>Preview Images</summary>
 <br>
 
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/Daijisho1.png)![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/Daijisho2.png)
+Preview 1|Preview 2|
+:-------|:----|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/Daijisho1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/Daijisho2.png)
 
 </details>
 
