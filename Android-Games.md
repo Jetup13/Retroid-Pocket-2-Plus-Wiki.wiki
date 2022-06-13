@@ -49,6 +49,7 @@ Grand Theft Auto San Andreas|🟥||N/A|Amazon Appstore version used.|
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩||Xbox|
 [Gris](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟥||Touch|
 [Gunfire Reborn](https://play.google.com/store/apps/details?id=com.duoyihk.m2m1)|🟩|Leave autofire on|Xbox/Touch|LT/RT don't work
+[GT Racing 2: real car game](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftRAHM)|🟩||Xbox|
 [Her Story](https://play.google.com/store/apps/details?id=com.MrSamBarlow.HerStoryGame)|🟩||V.mouse/Touch||
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩||Xbox/Touch|Menus require touch|
 Jade Empire|🟥||N/A|Black Screen and De-listed|
