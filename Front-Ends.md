@@ -61,6 +61,8 @@ Frontend|Price|Notes|
 
 </details>
 
+* [System Images Pack](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Extra/daijishouimagepack.zip) (Updated 6/12/22)
+
 # Launch Commands for Retroid Launcher
 
 * These are launch commands for the Retroid Launcher. 
