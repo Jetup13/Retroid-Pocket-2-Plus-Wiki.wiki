@@ -119,7 +119,7 @@ If you're ever needing to type out your folder path on the device:
 
 Storage|Path|
 :------|:---|
-Internal Storage|**/storage/emulated/0**
+Internal Storage|**/storage/emulated/0/**
 External micro SD Card|**/storage/sdcard0/**
 
 * _External SD card can also appear as **/storage/xxxx-xxxx/** (x = random string of numbers). It's best to use **/storage/sdcard0/** in this case if your swapping out multiple mirco SD card._
