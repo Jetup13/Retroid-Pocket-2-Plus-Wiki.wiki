@@ -67,6 +67,7 @@ Jade Empire|🟥||N/A|Black Screen and De-listed|
 [Jetpack Joyride](https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
 Jet Set Radio|🟩||Xbox|Amazon Appstore version used. De-listed|
 [Kosmic Revenge](https://play.google.com/store/apps/details?id=com.realtechvr.kosmikrevenge)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
+[Life is Strange](https://play.google.com/store/apps/details?id=com.squareenix.lis)|🟩||Xbox|Text can be hard to read
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩||Xbox|
 [Metal Slug](https://play.google.com/store/apps/details?id=com.dotemu.neogeo.mslug)|🟩||Xbox|
 [Minecraft](https://play.google.com/store/apps/details?id=com.mojang.minecraftpe)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
