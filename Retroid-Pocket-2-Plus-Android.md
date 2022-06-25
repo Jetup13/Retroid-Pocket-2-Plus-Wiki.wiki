@@ -23,7 +23,6 @@ The Game Assistant is a multifunction tool that pops up when loading a game. It 
 * Screenshot
 * Record
 
-To turn off the Game Assistant widget simply `swipe the top of your screen > tap the game controller icon (Floating Icon)`
 <details>
 <summary>Game Assistant Images</summary>
 <br>
@@ -33,6 +32,10 @@ Widget (On Screen)|Opened|Disable/Enable|
 ![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/gameassistant1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/gameassistant2.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/gameassistant3.png)
 
 </details>
+
+_To configure the key mapper: `Swipe the right side of the screen > Key Mapper > Drag & Drop the button(s) to your preferred location and press a button > Save`_
+
+_To turn off the Game Assistant widget: `Swipe the top of your screen > tap the game controller icon (Floating Icon)`_
 
 # Developer Mode
 
