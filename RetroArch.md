@@ -97,7 +97,7 @@ RetroArch|Will update later
 
 </details>
 
-# Adding L3/R3
+# Adding L3/R3/Menu Buttons
 
 You can easily add L3/R3 buttons through an overlay.
 
