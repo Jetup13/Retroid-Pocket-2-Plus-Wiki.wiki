@@ -36,7 +36,7 @@ Commodore PET|VICE xpet-lr|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
 Commodore PLUS/4|xplus4-lr|.d64, d71, d80, d81, d82, g64, g41, x64, t64, tap, prg, p00, crt, bin, zip, gz, d6z, d7z, d8z, g6z, g4z, x6z, cmd, m3u, vfl, vsf, nib, nbz, d2m, d4m|
 Commodore VICE-20|VICE xvic-lr|.d64, .zip, .7z, .t64, .crt, .prg, .nib, .tap|
 Doom|PRBoom-lr|.wad, .iwad, .pwad|
-DOS|DOSBox-core-lr, DOSBox-Pure-lr, DOSBox-SVN-lr|.dosz, .exe, .com, .bat, .conf, .cue, .zip|
+DOS|DOSBox-core-lr, DOSBox-Pure-lr, DOSBox-SVN-lr, DosBox Turbo, AnDOSBox, Magic Dosbox, aDOSBox|.dosz, .exe, .com, .img, .m3u, .bat, .conf, .cue, .zip|
 Fairchild ChannelIF|FreeChaF-lr|.bin, .rom, .chf, .zip|_**Required:**_ sl31253.bin, sl31254.bin, sl90025.bin
 GCE Vectrex|VecX-lr|.vec, .zip, .7z
 Handheld Electronic|GW-lr|mgw|
@@ -49,8 +49,8 @@ Mattel Intellivision|FreeIntv-lr|.bin, .int, .zip, .7z|_**Required:**_ exec.bin,
 Mega Duck/Cougar Boy|SameDuck-lr|.bin, .zip, .7z|
 MSX|blueMSX-lr, fMSX-lr|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
 MSX2|blueMSX-lr, fMSX-lr|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
-NEC PC Engine|Beetle PCE Fast-lr, Beetle SuperGrafx-lr|`.pce`, .chd, `.zip`, .7z|
-NEC PC Engine CD|Beetle PCE-lr,Beetle PCE Fast-lr|.pce, .ccd, .iso, .img, .chd, .cue|_**Required:**_ syscard3.pce _**Optional:**_ gexpress.pce, syscard1.pce, syscard2.pce
+NEC PC Engine|Beetle PCE Fast-lr, Beetle SuperGrafx-lr, PceEmu|`.pce`, .chd, `.zip`, .7z|
+NEC PC Engine CD|Beetle PCE-lr, Beetle PCE Fast-lr, PceEmu|.pce, .ccd, .iso, .img, .chd, .cue|_**Required:**_ syscard3.pce _**Optional:**_ gexpress.pce, syscard1.pce, syscard2.pce
 NEC PC-8800|QUASI88-lr|.d88, .u88, .m3u|_**Required:**_ [bios](https://docs.libretro.com/library/quasi88/#bios)
 NEC PC-98|Neko Project II Kai-lr, Neko Project II-lr|.d88, .fdi, .hdi, .zip|_**Required:**_ [bios](https://docs.libretro.com/library/neko_project_ii_kai/#bios)
 NEC PC-FX|Beetle PC-FX-lr|.chd, .zip, .cue, .ccd, .toc|_**Required:**_ pcfx.rom
