@@ -40,6 +40,39 @@ Rendering Mode|Mode > Buffered Rendering|Switch to Non-buffered if you have prob
 Framerate Control|Frame skipping > 1|
 Framerate Control|Auto framskip > On|
 
+# SwanStation (Libretro)
+
+<table>
+<tr>
+<th>Core Option</th>
+<th>Setting Change</th>
+<th>Note</th>
+</tr>
+<tr>
+<td>Console Settings</td>
+<td>Fast Boot > On</td>
+<td>Skips Bios</td>
+</tr>
+<tr>
+<td>Enhancement Settings</td>
+<td>Software</td>
+<td>Increases performance at the cost of not being able to use PGXP or increase resolution</td>
+</tr>
+<tr>
+<td rowspan="2">Display Settings</td>
+<td>Core Provided Aspect Ratio > 4:3</td>
+<td></td>
+</tr>
+<tr>
+<td>Display OSD Messages > Off</td>
+<td></td>
+</tr>
+<tr>
+<td>Port Settings</td>
+<td>Memory Card 1 Type > Separate Card Per Game (Game Title)
+<td></td>
+</table>
+
 # Yaba Sanshiro 2
 
 Setting|Option|
