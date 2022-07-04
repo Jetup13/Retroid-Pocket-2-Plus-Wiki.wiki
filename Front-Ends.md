@@ -63,7 +63,15 @@ Preview 1|Preview 2|
 
 </details>
 
-* [System Images Pack](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Extra/daijishouimagepack.zip) (Updated 6/12/22)
+<details>
+<summary>How download a wallpaper pack</summary>
+<br>
+
+1. `Settings` > Scroll down to `Appearance` > `Download platform wallpapers pack`
+
+2. Choose a pack > Download Pack
+
+</details>
 
 # Launch Commands for Retroid Launcher
 
