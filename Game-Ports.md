@@ -8,9 +8,12 @@ This portion are for native ports on the android platform.
 
 | Port Name| Files Required|Fixes|Input Type|Notes|
 | ---------|:-------------:|:---:|:--------:|:---:|
+|[AlephOne](https://github.com/daniele-rapagnani/alephone-android/releases)  (Marathon Trilogy)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/AlephOne.txt)||Xbox/Touch||
 |[CorsixTH-Android](https://github.com/alanwoolley/CorsixTH-Android#download) (Theme Hospital)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/CorsixTH.txt)||Touch||
+[ddlc-android](https://github.com/saber-nyan/ddlc-android/releases) (Doki Doki Literature Club! Android port)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/DDLC.txt)||Touch||
 |[DevilutionX](https://github.com/diasurgical/devilutionX) (Diablo 1)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/DevilutionX.txt)| |Xbox||
 |[DIII4A](https://github.com/glKarin/com.n0n3m4.diii4a) (Doom 3)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/DIII4A.txt)|Turn off lighting|Xbox|Don't change movement input|
+[Funkin-Android](https://github.com/luckydog7/Funkin-android/releases) (Friday Night Funkin)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Funkin.txt)||Xbox|
 [Jazz 2 Resurrection](https://github.com/deathkiller/jazz2#android) (Jazz Jackrabbit 2)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Jazz2.txt)||Xbox|
 [Nuclear Throne Mobile](https://toncho.itch.io/nuclear-throne-mobile)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/ntm.txt)|Settings > Controls > Remap Controls|Xbox|
 |[Open Lara](https://github.com/XProger/OpenLara) (Tomb Raider 1)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Open%20Lara.txt)|Long press app icon > App info > Permissions > Storage > On. |Xbox|Change detail level to mid|
@@ -18,6 +21,7 @@ This portion are for native ports on the android platform.
 |[OpenRCT2](https://openrct2.org/) (Roller Coaster Tycoon 2)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/OpenRCT2.txt)||Touch|
 |[RVGL](https://re-volt.io/downloads/game) (Re-Volt)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/RVGL.txt)|Switch the controller in the options menu|Xbox||
 [San Andreas Unity](https://github.com/GTA-ASM/SanAndreasUnity/wiki/Running-on-Android) (GTA SA Multiplayer)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/SanAndreasUnity.txt)|Options > Input > Use Touch input off|Xbox/Touch|Controls are a mess. Not worth it|
+[Sonic 1 SMS](https://sonic-sms-remake.blogspot.com/p/one.html)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Sonic1SMS.txt)|When it ask to edit the controls on first start, map it randomly, and choose "No" when it ask you to save.|Xbox||
 [Source Engine Player](https://discord.com/invite/NaAhjQt6) (Half Life 2)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/HalfLife2.txt)|Options > Mouse > Enable Gamepad / Touch > Disable Touch|Xbox|
 [Spelunky Classic HD](https://yancharkin.itch.io/spelunky-classic-hd)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/SPCHD.txt)|Options > Touch controls visibility > 0|Xbox
 [VA-11 HALL-A](https://drive.google.com/drive/folders/1YM3VtTuzeWWge9Tk8GPPjWn2IRBSowgn)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/VallHallA.txt)|Enable virtual mouse mode by holding the home button for 3 seconds.|Touch/V.Mouse
