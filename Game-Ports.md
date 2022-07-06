@@ -9,6 +9,7 @@ This portion are for native ports on the android platform.
 | Port Name| Files Required|Fixes|Input Type|Notes|
 | ---------|:-------------:|:---:|:--------:|:---:|
 |[AlephOne](https://github.com/daniele-rapagnani/alephone-android/releases)  (Marathon Trilogy)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/AlephOne.txt)||Xbox/Touch||
+|[AM2R - Another Metroid 2 Remake](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases/tag/2.2.0) (Metroid II Fan Remake)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/AM2R.txt)|Options > Display Settings > Turn off Widescreen|Xbox||
 |[CorsixTH-Android](https://github.com/alanwoolley/CorsixTH-Android#download) (Theme Hospital)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/CorsixTH.txt)||Touch||
 [ddlc-android](https://github.com/saber-nyan/ddlc-android/releases) (Doki Doki Literature Club! Android port)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/DDLC.txt)||Touch||
 |[DevilutionX](https://github.com/diasurgical/devilutionX) (Diablo 1)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/DevilutionX.txt)| |Xbox||
