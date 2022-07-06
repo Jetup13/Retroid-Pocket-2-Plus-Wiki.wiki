@@ -129,7 +129,7 @@ Game Name|🟩🟧🟥|Fixes|Input Method used and/or needed|Notes
 
 # Amazon App Store
 
-Retroid Pocket 2 Plus is seemingly killing background processes that are needed to connect to Amazons servers (GameCircle).
+Retroid Pocket 2 Plus seemingly kill's background processes that are needed to connect to Amazons servers (GameCircle).
 
 If using the Amazon App Store make sure to do the following so you won't get pesky connection failed errors:
 
