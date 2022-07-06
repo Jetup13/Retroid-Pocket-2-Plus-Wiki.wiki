@@ -15,6 +15,7 @@ Title|Console|Genre|Developer|
 [Bobl](https://morphcatgames.itch.io/bobl)|NES|Platformer|[Morphcat Games](https://morphcatgames.itch.io/)
 [Breksta's Cat](https://notimplementedlife.itch.io/brekstascat)|Game Boy|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
 [Celeste Classic](https://github.com/JeffRuLz/Celeste-Classic-GBA)|Game Boy Advance|Platformer|Matt Thorson and Noel Berry
+[ChronoKnight](https://artixgames.itch.io/chronoknight)|NES|Action|[Artix](https://artixgames.itch.io/chronoknight)
 [Cookies Bakery](https://leafthief.itch.io/cookies-bakery)|Game Boy|Simulation|[leafthief](https://leafthief.itch.io/)
 [Dangan GB](https://snorpung.itch.io/dangan-gb)|Game Boy|Shoot 'em Up|[snorpung](https://snorpung.itch.io/)
 [Deadeus](https://izma.itch.io/deadeus)|Game Boy|Adventure|[izma](https://izma.itch.io/)
