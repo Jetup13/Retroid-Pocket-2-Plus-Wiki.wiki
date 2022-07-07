@@ -47,10 +47,10 @@ RetroArch Main Menu > Online Updater > Core Downloader
 |Gong|None||||
 |Jump 'n Bump|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/JumpnBumpLibretro.txt)||Local Multiplayer only|
 |Mr. Boom (Bomberman)|None|||
-|Quake I (TyrQuake)|File Structure|||
+|Quake I (TyrQuake)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/TyrQuake.txt)|Quick Menu > Options > Resolution > 640x480||
 |Quake II (vitaQuake 2)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/vitaQuake2Libretro.txt)|Quick Menu > Options > Internal Resolution > 640x480||
 |Quake II (vitaQuake 2 Rogue)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/vitaQuake2RLibretro.txt)|Quick Menu > Options > Internal Resolution > 640x480||
 |Quake II (vitaQuake 2 Xatrix)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/vitaQuake2XLibretro.txt)|Quick Menu > Options > Internal Resolution > 640x480||
 |Quake II (vitaQuake 2 Zaero)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/vitaQuake2ZLibretro.txt)|Quick Menu > Options > Internal Resolution > 640x480||
 |Rick Dangerous (XRick)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/RickLibretro.txt)|||
-|Super Bros War|File Structure|||
+|Super Bros War|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/SuperBroWars.txt)|||
