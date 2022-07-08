@@ -51,6 +51,10 @@ Preview 1|Preview 2|
 
 2. Select the emulator > `Save`
 
+#1|#2
+:-|:-
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator2.png)
+
 </details>
 
 <details>
@@ -60,6 +64,10 @@ Preview 1|Preview 2|
 1. `Library` > Swipe the bottom section to the right until you get to `Edit Item`
 
 2. `Custom Player` On > Use Drop-down > `Save`
+
+#1|#2
+:-|:-
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator3.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daiemulator4.png)
 
 </details>
 
