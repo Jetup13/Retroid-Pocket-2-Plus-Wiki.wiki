@@ -16,6 +16,7 @@ This portion are for native ports on the android platform.
 |[DIII4A](https://github.com/glKarin/com.n0n3m4.diii4a) (Doom 3)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/DIII4A.txt)|Turn off lighting|Xbox|Don't change movement input|
 [Funkin-Android](https://github.com/luckydog7/Funkin-android/releases) (Friday Night Funkin)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Funkin.txt)||Xbox|
 [Jazz 2 Resurrection](https://github.com/deathkiller/jazz2#android) (Jazz Jackrabbit 2)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Jazz2.txt)||Xbox|
+[Maldita Castilla](https://locomalito.com/maldita_castilla.php)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/MalditaCastilla.txt)||Xbox|
 [Nuclear Throne Mobile](https://toncho.itch.io/nuclear-throne-mobile)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/ntm.txt)|Settings > Controls > Remap Controls|Xbox|
 |[Open Lara](https://github.com/XProger/OpenLara) (Tomb Raider 1)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Open%20Lara.txt)|Long press app icon > App info > Permissions > Storage > On. |Xbox|Change detail level to mid|
 |[OpenMW](https://github.com/xyzz/openmw-android/releases) (Morrowind)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/OpenMW.txt)|Change UI Scale Factor to around .80|Xbox/Touch|
