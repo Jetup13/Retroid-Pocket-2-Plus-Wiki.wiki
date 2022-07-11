@@ -19,6 +19,7 @@ Title|Playable|Fixes|Input Style|Notes|
 [AlephOne](https://github.com/daniele-rapagnani/alephone-android/releases) (Marathon Trilogy)|🟩||Xbox/Touch|
 [AM2R - Another Metroid 2 Remake](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases/tag/2.2.0) (Metroid II Fan Remake)|🟩|Options > Display Settings > Turn off Widescreen|Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩||Xbox/Touch|
+[Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩||Xbox/Touch|
 [Asphalt 8](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA8HM)|🟩||Xbox|Can get choppy
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩||Xbox|
 [Bards Tale](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩||Xbox|
@@ -72,6 +73,7 @@ Jade Empire|🟥||N/A|Black Screen and De-listed|
 Jet Set Radio|🟩||Xbox|Amazon Appstore version used. De-listed|
 [Kosmic Revenge](https://play.google.com/store/apps/details?id=com.realtechvr.kosmikrevenge)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
 [Life is Strange](https://play.google.com/store/apps/details?id=com.squareenix.lis)|🟩||Xbox|Text can be hard to read
+[Maldita Castilla](https://locomalito.com/maldita_castilla.php)|🟩||Xbox|
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩||Xbox|
 [Metal Slug](https://play.google.com/store/apps/details?id=com.dotemu.neogeo.mslug)|🟩||Xbox|
 [Minecraft](https://play.google.com/store/apps/details?id=com.mojang.minecraftpe)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
