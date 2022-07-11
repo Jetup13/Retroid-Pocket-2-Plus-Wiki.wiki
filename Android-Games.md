@@ -15,6 +15,7 @@ V.Mouse|Virtual mouse mode was used (Hold Home button for 3 seconds)
 
 Title|Playable|Fixes|Input Style|Notes|
 :----|:-------:|:----|:----------|:----|
+[Abbaye des Morts](https://locomalito.com/abbaye_des_morts.php)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Alien Blackout](https://play.google.com/store/apps/details?id=com.D3Go.mendel)|🟩||Touch|
 [AlephOne](https://github.com/daniele-rapagnani/alephone-android/releases) (Marathon Trilogy)|🟩||Xbox/Touch|
 [AM2R - Another Metroid 2 Remake](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases/tag/2.2.0) (Metroid II Fan Remake)|🟩|Options > Display Settings > Turn off Widescreen|Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
@@ -73,7 +74,7 @@ Jade Empire|🟥||N/A|Black Screen and De-listed|
 Jet Set Radio|🟩||Xbox|Amazon Appstore version used. De-listed|
 [Kosmic Revenge](https://play.google.com/store/apps/details?id=com.realtechvr.kosmikrevenge)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
 [Life is Strange](https://play.google.com/store/apps/details?id=com.squareenix.lis)|🟩||Xbox|Text can be hard to read
-[Maldita Castilla](https://locomalito.com/maldita_castilla.php)|🟩||Xbox|
+[Maldita Castilla](https://locomalito.com/maldita_castilla.php)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Max Payne Mobile](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩||Xbox|
 [Metal Slug](https://play.google.com/store/apps/details?id=com.dotemu.neogeo.mslug)|🟩||Xbox|
 [Minecraft](https://play.google.com/store/apps/details?id=com.mojang.minecraftpe)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
