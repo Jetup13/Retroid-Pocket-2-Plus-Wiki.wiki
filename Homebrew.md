@@ -29,11 +29,13 @@ Title|Console|Genre|Developer|
 [Loonies 8192](https://thp.itch.io/loonies-8192)|Multiplatform|Puzzle|[Thomas Perl](https://thp.itch.io/)
 [Lunar Limit](http://pubby.github.io/lunarlimit.nes)|NES|Shoot 'em Up|[pubby](http://pubby.games/)
 [Notebook Adventure](https://notimplementedlife.itch.io/notebook-adventure)|Game Boy Advance|Platformer|[NotImplementedLife](https://notimplementedlife.itch.io/)
+[Piecrust](https://pdroms.de/files/nintendo-gameboy-gb-gameboycolor-gbc/pie-crust-v1-0)|Game Boy Color|Puzzle|Jarvik7
 [Postie](https://invertedhat.itch.io/postie)|Game Boy Color|Platformer|[invertedHat](https://invertedhat.itch.io/)
 [PSXFunkin](https://github.com/cuckydev/PSXFunkin)|PlayStation|Rhythem|[cuckydev](https://github.com/cuckydev/)
 [Pocket Meat](https://bomberdev.itch.io/pocket-meat)|Game Boy Advance|Platformer|[BomberDev](https://bomberdev.itch.io/)
 [Pyoro 64](https://n64squid.com/pyoro-64/)|Nintendo 64|Arcade|[n64squid](https://n64squid.com/)
 [Rubik](https://notimplementedlife.itch.io/rubik)|Game Boy|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
+[Ruby & Rusty Save The Crows](https://maxoakland.itch.io/ruby-rusty-save-the-crows)|Game Boy Color|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Sam Mallard – The Case of the Missing Swan](https://snorpung.itch.io/sam-mallard-gb)|Game Boy|Adventure|[snorpung](https://snorpung.itch.io/)
 [Sienna](https://tangramgames.itch.io/sienna)|Love|Platformer|[Tangram Games](https://tangramgames.dk/)
 [Super Boss Gaiden](https://superbossgaiden.superfamicom.org/)|Multiplatform|Platformer|Dieter von Laser/ChronoMoogle
