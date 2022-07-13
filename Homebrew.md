@@ -11,6 +11,7 @@ Title|Console|Genre|Developer|
 [Alter Ego](https://retrosouls.itch.io/alterego16bit)|Mega Drive|Platformer|[RetroSouls](https://retrosouls.itch.io/)
 [An Autumn With You](https://leafthief.itch.io/autumn)|Game Boy|Adventure|[leafthief](https://leafthief.itch.io/)
 [Binding of Isaac, The: Game Boy Edition](https://jrob774.itch.io/the-binding-of-isaac-gbjam8-edition)|Game Boy|Roguelike|[Joshua Robertson](https://jrob774.itch.io/)
+[Bitterroot](https://horatiunyc.itch.io/bitterroot)|Game Boy|Adventure|[Horatie.nyc](https://horatiunyc.itch.io/)
 [Black Castle](https://user0x7f.itch.io/black-castle)|Game Boy|Action Platformer|[User0x7f](https://user0x7f.itch.io/)
 [Bobl](https://morphcatgames.itch.io/bobl)|NES|Platformer|[Morphcat Games](https://morphcatgames.itch.io/)
 [Breksta's Cat](https://notimplementedlife.itch.io/brekstascat)|Game Boy|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
@@ -47,3 +48,4 @@ Title|Console|Genre|Developer|
 [Warp Coin Catastrophe, The](http://game.warp.world/)|Game Boy|Visual Novel|[Proximity Sound](https://proximitysound.itch.io/)
 [Wartris](https://www.wartris.com/articles/view/wartris)|PlayStation|Puzzle|Pissteam
 [Wartris++](http://www.wartris.com/articles/view/wartris-2)|PlayStation|Puzzle|Pissteam
+[Wishing Sarah](https://asteristic.itch.io/wishing-sarah)|Game Boy|Adventure|[Asteristic Game Studio](https://asteristic.itch.io/)
