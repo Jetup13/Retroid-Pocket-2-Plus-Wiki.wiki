@@ -89,7 +89,7 @@ Title|Genre|Developer|
 Title|Genre|Developer|
 :----|:----|:--------|
 [Bobl](https://morphcatgames.itch.io/bobl)|Platformer|[Morphcat Games](https://morphcatgames.itch.io/)
-[ChronoKnight](https://artixgames.itch.io/chronoknight)|Action|[Artix](https://artixgames.itch.io/chronoknight)
+[ChronoKnight](https://artixgames.itch.io/chronoknight)|Action|[Artix](https://artixgames.itch.io/)
 [Hyperbeatz](https://mysticalwheelbarrow.itch.io/hyperbeatz)|Rhythm|[Mystical Wheelbarrow](https://mysticalwheelbarrow.itch.io/)
 [Lunar Limit](http://pubby.github.io/lunarlimit.nes)|Shoot 'em Up|[pubby](http://pubby.games/)
 
