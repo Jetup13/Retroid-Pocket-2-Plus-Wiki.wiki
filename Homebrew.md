@@ -21,14 +21,19 @@ Title|Genre|Developer|
 [Don't Forget About Me](https://suitntie22.itch.io/dont-forget-about-me)|Action RPG|[suitntie22](https://suitntie22.itch.io/)
 [GBVR - Virtual Trader](https://polyducks.itch.io/virtual-trader)|Other|[Polyducks](https://polyducks.itch.io/)
 [If](https://neuromage.itch.io/if)|RPG|[Neuromage Studio](https://neuromage.itch.io/)
+[Life in The Analog Age Rainy Day](https://gabeswarr.itch.io/rainy-day)|Other|[Gabe Swarr](https://gabeswarr.itch.io/)
+[LURK](https://anildemir.itch.io/lurk)|Action|[Anil Demir](https://anildemir.itch.io/)
 [Midterm Moments](https://toadstoolpicnic.itch.io/midterm-moments)|Visual Novel|[Toadstoolpicnic](https://toadstoolpicnic.itch.io/)
 [Rubik](https://notimplementedlife.itch.io/rubik)|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
 [Sam Mallard – The Case of the Missing Swan](https://snorpung.itch.io/sam-mallard-gb)|Adventure|[snorpung](https://snorpung.itch.io/)
 [Super Imposter Bros](https://lumpytouch.itch.io/super-impostor-bros)|Platformer|[Lumpy](https://lumpytouch.itch.io/)
 [Sushi Nights](https://zalo.itch.io/sushi-nights)|Platformer|[Zalo](https://zalo.itch.io/)
 [Sushi Gun](https://metagamemike.itch.io/sushigun)|Action|[MetagameMike](https://metagamemike.itch.io/)
+[There's Nothing To Do In This Town](https://donotrunwithpixels.itch.io/theres-nothing-to-do-in-this-town)|RPG|[donotrunwithpixels](https://donotrunwithpixels.itch.io/)
+[Toast That Died And Went To Heaven, The](https://donotrunwithpixels.itch.io/toast)|Platformer|[donotrunwithpixels](https://donotrunwithpixels.itch.io/)
 [Tobu Tobu Girl](https://tangramgames.dk/tobutobugirl/)|Platformer|[Tangram Games](https://tangramgames.dk/)
 [Trabant](https://notimplementedlife.itch.io/trabant)|Simulation|[NotImplementedLife](https://notimplementedlife.itch.io/)
+[Usurper Ghoul](https://evandahm.itch.io/usurper-ghoul)|Adventure|[evvandahm](https://evandahm.itch.io/)
 [Warp Coin Catastrophe, The](http://game.warp.world/)|Visual Novel|[Proximity Sound](https://proximitysound.itch.io/)
 [Wishing Sarah](https://asteristic.itch.io/wishing-sarah)|Adventure|[Asteristic Game Studio](https://asteristic.itch.io/)
 
@@ -90,8 +95,11 @@ Title|Genre|Developer|
 :----|:----|:--------|
 [Bobl](https://morphcatgames.itch.io/bobl)|Platformer|[Morphcat Games](https://morphcatgames.itch.io/)
 [ChronoKnight](https://artixgames.itch.io/chronoknight)|Action|[Artix](https://artixgames.itch.io/)
+[D-Pad Hero](https://www.dpadhero.com/Download.html)|Rhythm|Kent Hansen, Andreas Pedersen
+[D-Pad Hero 2](https://www.dpadhero.com/Download.html)|Rhythm|Kent Hansen, Andreas Pedersen
 [Hyperbeatz](https://mysticalwheelbarrow.itch.io/hyperbeatz)|Rhythm|[Mystical Wheelbarrow](https://mysticalwheelbarrow.itch.io/)
 [Lunar Limit](http://pubby.github.io/lunarlimit.nes)|Shoot 'em Up|[pubby](http://pubby.games/)
+[Streemerz](https://www.fauxgame.com/)|Platformer|Mr. Podunkian
 
 # PlayStation
 
