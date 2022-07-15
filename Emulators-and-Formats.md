@@ -148,4 +148,23 @@ Final Fantasy IX (USA) (Disc 3).cue
 Final Fantasy IX (USA) (Disc 4).cue
 ```
 
-4. Save file
+4. Save file and place in the same folder as the content
+
+You can also have your content in different folders. This is useful for front-ends that might scan disc and m3u files, leading to multiple files. Simply write the path to the content in the m3u files.
+
+1. Let's say you typically place your psx games in `/sdcard0/roms/psx/`.
+
+2. Now create a folder outside the psx folder. Let's name it `psxmutltidisc`.
+
+3. As an example lets use Metal Gear Solid and place each disc in the newly created folder `/sdcard0/roms/psxmultidisc/`. 
+
+4. Now you can simply write your m3u file as such:
+
+```
+./../psxmultidisc/Metal Gear Solid (USA) (Disc 1) (Rev 1).chd
+./../psxmultidisc/Metal Gear Solid (USA) (Disc 2) (Rev 1).chd
+```
+
+5. Save and place the file in our example folder `/sdcard0/roms/psx/`
+
+Now your preferred front-end will only scan and show one file instead of three (in this case).
