@@ -61,9 +61,12 @@ Title|Genre|Developer|
 [Inheritors of the Oubliette](https://mahoushoujomagicalmoestar.itch.io/inheritors-of-the-oubliette)|Adventure|[Magical Moestar](https://mahoushoujomagicalmoestar.itch.io/)
 [Necropolis](https://jehoz.itch.io/necropolis)|Adventure|[jehoz](https://jehoz.itch.io/)
 [Notebook Adventure](https://notimplementedlife.itch.io/notebook-adventure)|Platformer|[NotImplementedLife](https://notimplementedlife.itch.io/)
+[Picross Advance](https://drive.google.com/file/d/1jInY9ZLsVj2q96MnO4d_6zX9wK4NPih8/view?usp=sharing)|Puzzle|Phantom
 [Pocket Meat](https://bomberdev.itch.io/pocket-meat)|Platformer|[BomberDev](https://bomberdev.itch.io/)
 [Scolls of Fire](https://akouzoukos.itch.io/scrollsoffire)|Action|[akouzoukos](https://akouzoukos.itch.io/)
 [Skyland](https://evanbowman.itch.io/skyland)|Strategy|[evenbowman](https://evanbowman.itch.io/)
+[Sudoku Micro](https://pdroms.de/files/nintendo-gameboyadvance-gba/sudoku-micro-rc-1)|Puzzle|DJP
+[Sushi The Cat](https://drive.google.com/file/d/1VnpwwHs32bGIkkeVOYbJzWHXmu-iIAmd/view?usp=sharing)|Platformer|N3TKAT
 [xniq](https://exelotl.itch.io/xniq)|Puzzle|[exelotl](https://exelotl.itch.io/xniq)
 
 # Love
@@ -93,6 +96,7 @@ Title|Genre|Developer|
 
 Title|Genre|Developer|
 :----|:----|:--------|
+[Alter Ego](https://shiru.untergrund.net/files/nes/alter_ego.zip)|Puzzle|[Shiru](https://shiru.untergrund.net/)
 [Bobl](https://morphcatgames.itch.io/bobl)|Platformer|[Morphcat Games](https://morphcatgames.itch.io/)
 [ChronoKnight](https://artixgames.itch.io/chronoknight)|Action|[Artix](https://artixgames.itch.io/)
 [D-Pad Hero](https://www.dpadhero.com/Download.html)|Rhythm|Kent Hansen, Andreas Pedersen
@@ -100,6 +104,8 @@ Title|Genre|Developer|
 [Hyperbeatz](https://mysticalwheelbarrow.itch.io/hyperbeatz)|Rhythm|[Mystical Wheelbarrow](https://mysticalwheelbarrow.itch.io/)
 [Lunar Limit](http://pubby.github.io/lunarlimit.nes)|Shoot 'em Up|[pubby](http://pubby.games/)
 [Streemerz](https://www.fauxgame.com/)|Platformer|Mr. Podunkian
+[Touhou Rououmu](https://kyoske.sakura.ne.jp/index.cgi?p=%E6%9D%B1%E6%96%B9%E8%80%81%E6%A1%9C%E5%A4%A2)|Shoot 'em Up|[Kyoske](https://kyoske.sakura.ne.jp/)
+[Wolfling](https://lazycow.itch.io/wolfling)|Action|[Lazycow](https://lazycow.itch.io/)
 
 # PlayStation
 
