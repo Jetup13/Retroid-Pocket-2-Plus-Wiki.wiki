@@ -103,6 +103,7 @@ Title|Genre|Developer|
 [D-Pad Hero 2](https://www.dpadhero.com/Download.html)|Rhythm|Kent Hansen, Andreas Pedersen
 [Hyperbeatz](https://mysticalwheelbarrow.itch.io/hyperbeatz)|Rhythm|[Mystical Wheelbarrow](https://mysticalwheelbarrow.itch.io/)
 [Lunar Limit](http://pubby.github.io/lunarlimit.nes)|Shoot 'em Up|[pubby](http://pubby.games/)
+[RevolvingGems](https://kyoske.sakura.ne.jp/nes/RevolvingGems100.zip)|Puzzle|[Kyoske](https://kyoske.sakura.ne.jp/)
 [Streemerz](https://www.fauxgame.com/)|Platformer|Mr. Podunkian
 [Touhou Rououmu](https://kyoske.sakura.ne.jp/index.cgi?p=%E6%9D%B1%E6%96%B9%E8%80%81%E6%A1%9C%E5%A4%A2)|Shoot 'em Up|[Kyoske](https://kyoske.sakura.ne.jp/)
 [Wolfling](https://lazycow.itch.io/wolfling)|Action|[Lazycow](https://lazycow.itch.io/)
