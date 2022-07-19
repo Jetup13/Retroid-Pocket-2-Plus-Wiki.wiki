@@ -14,6 +14,7 @@ Title|Genre|Developer|
 [Black Castle](https://user0x7f.itch.io/black-castle)|Action Platformer|[User0x7f](https://user0x7f.itch.io/)
 [Breksta's Cat](https://notimplementedlife.itch.io/brekstascat)|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
 [Cookies Bakery](https://leafthief.itch.io/cookies-bakery)|Simulation|[leafthief](https://leafthief.itch.io/)
+[Crate Place](https://reachcoding.eu/crate-place)|Puzzle|[reachCoding](https://reachcoding.eu/)
 [Dangan GB](https://snorpung.itch.io/dangan-gb)|Shoot 'em Up|[snorpung](https://snorpung.itch.io/)
 [Deadeus](https://izma.itch.io/deadeus)|Adventure|[izma](https://izma.itch.io/)
 [Deep Forest](https://small.itch.io/deep-forest)|Puzzle|[Kevin Trepanier](https://small.itch.io/)
@@ -94,10 +95,18 @@ Title|Genre|Developer|
 
 Title|Genre|Developer|
 :----|:----|:--------|
+[Alice's Mom's Rescue](http://orionsoft.free.fr/)|Platformer|[Orion_](http://orionsoft.free.fr/)
+[Alice Sisters](http://orionsoft.free.fr/)|Platformer|[Orion_](http://orionsoft.free.fr/)
+[Elansar](http://orionsoft.free.fr/)|Point & Click|[Orion_](http://orionsoft.free.fr/)
+[Escape 2042 : The Truth Defenders](http://orionsoft.free.fr/)|Platformer|[Orion_](http://orionsoft.free.fr/)
 [Loonies 8192](https://thp.itch.io/loonies-8192)|Puzzle|[Thomas Perl](https://thp.itch.io/)
+[Philia : The Sequel to Elansar](http://orionsoft.free.fr/)|Point & Click|[Orion_](http://orionsoft.free.fr/)
 [Robo-Ninja Climb](https://gauauu.itch.io/robo-ninja-climb)|Action|[gauauu](https://gauauu.itch.io/)
 [Super Boss Gaiden](https://superbossgaiden.superfamicom.org/)|Platformer|Dieter von Laser/ChronoMoogle
 [Sword of Ianna, The](http://www.retroworks.es/php/game_en.php?id=15)|Platformer|[Retroworks](http://www.retroworks.es/)
+[Yopaz 3D](http://orionsoft.free.fr/)|Puzzle|[Orion_](http://orionsoft.free.fr/)
+[Yopaz IceStar](http://orionsoft.free.fr/)|Puzzle|[Orion_](http://orionsoft.free.fr/)
+[Zia and the Goddesses of Magic](http://orionsoft.free.fr/)|RPG|[Orion_](http://orionsoft.free.fr/)
 
 # NES
 
@@ -123,6 +132,7 @@ Title|Genre|Developer|
 
 Title|Genre|Developer|
 :----|:----|:--------|
+[Escape from the North](https://reachcoding.eu/escape-from-the-north)|Puzzle|[reachCoding](https://reachcoding.eu/)
 [PSXFunkin](https://github.com/cuckydev/PSXFunkin)|Rhythem|[cuckydev](https://github.com/cuckydev/)
 [Wartris](https://www.wartris.com/articles/view/wartris)|Puzzle|Pissteam
 [Wartris++](http://www.wartris.com/articles/view/wartris-2)|Puzzle|Pissteam
