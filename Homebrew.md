@@ -76,19 +76,26 @@ Title|Genre|Developer|
 [Duck Marines](https://tangramgames.itch.io/duckmarines)|Puzzle|[Tangram Games](https://tangramgames.dk/)
 [Sienna](https://tangramgames.itch.io/sienna)|Platformer|[Tangram Games](https://tangramgames.dk/)
 
-# MegaDrive
+# MegaDrive/Genesis
 
 Title|Genre|Developer|
 :----|:----|:--------|
 [30 Years of Nintendon't](https://drludos.itch.io/30-years-of-nintendont)|Action|[Dr.Ludos](https://drludos.itch.io/)
 [Alter Ego](https://retrosouls.itch.io/alterego16bit)|Platformer|[RetroSouls](https://retrosouls.itch.io/)
 [Cave Story MD](https://github.com/andwn/cave-story-md/releases/tag/v0.7.0)|Platformer|[andwn](https://github.com/andwn)
+[GLUF](https://retrosouls.itch.io/gluf-16bit)|Platformer|[RetroSouls](https://retrosouls.itch.io/)
+[GraviBots](https://retrosouls.itch.io/gravibots16bit)|Platformer|[RetroSouls](https://retrosouls.itch.io/)
+[Misplaced](https://retrosouls.itch.io/misplaced)|Puzzle|[RetroSouls](https://retrosouls.itch.io/)
+[Old Towers](https://retrosouls.itch.io/old-towers)|Action|[RetroSouls](https://retrosouls.itch.io/)
+[TOURMALINE](https://retrosouls.itch.io/tourmaline)|Platformer|[RetroSouls](https://retrosouls.itch.io/)
+[YAZZIE](https://retrosouls.itch.io/yazzie16bit)|Platformer|[RetroSouls](https://retrosouls.itch.io/)
 
 # Multiplatform
 
 Title|Genre|Developer|
 :----|:----|:--------|
 [Loonies 8192](https://thp.itch.io/loonies-8192)|Puzzle|[Thomas Perl](https://thp.itch.io/)
+[Robo-Ninja Climb](https://gauauu.itch.io/robo-ninja-climb)|Action|[gauauu](https://gauauu.itch.io/)
 [Super Boss Gaiden](https://superbossgaiden.superfamicom.org/)|Platformer|Dieter von Laser/ChronoMoogle
 [Sword of Ianna, The](http://www.retroworks.es/php/game_en.php?id=15)|Platformer|[Retroworks](http://www.retroworks.es/)
 
@@ -103,9 +110,13 @@ Title|Genre|Developer|
 [D-Pad Hero 2](https://www.dpadhero.com/Download.html)|Rhythm|Kent Hansen, Andreas Pedersen
 [Hyperbeatz](https://mysticalwheelbarrow.itch.io/hyperbeatz)|Rhythm|[Mystical Wheelbarrow](https://mysticalwheelbarrow.itch.io/)
 [Lunar Limit](http://pubby.github.io/lunarlimit.nes)|Shoot 'em Up|[pubby](http://pubby.games/)
+[Project DART](https://cuttercross.itch.io/project-dart)|Platformer|[CutterCross](https://cuttercross.itch.io/)
 [RevolvingGems](https://kyoske.sakura.ne.jp/nes/RevolvingGems100.zip)|Puzzle|[Kyoske](https://kyoske.sakura.ne.jp/)
 [Streemerz](https://www.fauxgame.com/)|Platformer|Mr. Podunkian
+[Spacegulls](https://morphcatgames.itch.io/spacegulls)|Platformer|[Morphcat Games](https://morphcatgames.itch.io/)
+[Super Homebrew War](https://gauauu.itch.io/super-homebrew-war)|Fighting|[gauauu](https://gauauu.itch.io/)
 [Touhou Rououmu](https://kyoske.sakura.ne.jp/index.cgi?p=%E6%9D%B1%E6%96%B9%E8%80%81%E6%A1%9C%E5%A4%A2)|Shoot 'em Up|[Kyoske](https://kyoske.sakura.ne.jp/)
+[Tower of Turmoil, The](https://cuttercross.itch.io/the-tower-of-turmoil)|Platformer|[CutterCross](https://cuttercross.itch.io/)
 [Wolfling](https://lazycow.itch.io/wolfling)|Action|[Lazycow](https://lazycow.itch.io/)
 
 # PlayStation
