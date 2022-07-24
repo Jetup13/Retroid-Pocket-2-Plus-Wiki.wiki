@@ -39,6 +39,10 @@ Preview 1|Preview 2|
 
 3. Hit `Sync` to let the front-end find and scrape your games
 
+#1|#2|
+:-------|:----|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daisystems1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/daisystems2.png)
+
 * _To add systems not available through the download I'd recommend editing one of [these](https://github.com/magneticchen/Daijishou/tree/main/platforms) JSON files and importing it through `Settings > More Settings > Import platform`_
 
 </details>
