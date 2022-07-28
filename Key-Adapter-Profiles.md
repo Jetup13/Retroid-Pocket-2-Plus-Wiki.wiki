@@ -12,6 +12,8 @@
 
 # Profiles
 
+* To save json file: Right click and save link as
+
 Game Name|JSON File|Modifications|Created by
 :----|:------|:----------|:-------
 RiriRhythm|[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/KeyAdapter/RiriRhythm%20config.json)|Face buttons used for song input|Jetup13
