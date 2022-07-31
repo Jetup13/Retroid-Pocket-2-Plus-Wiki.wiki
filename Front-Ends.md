@@ -277,6 +277,21 @@ Data Type|
 </details>
 
 <details>
+<summary>Redream (Dreamcast)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Redream 
+Package|io.recompiled.redream
+Activity|io.recompiled.redream.MainActivity
+RetroArch Core|
+Rom path key|
+Data type|`*/*`
+
+</details>
+
+<details>
 <summary>RetroArch</summary>
 <br>
 
