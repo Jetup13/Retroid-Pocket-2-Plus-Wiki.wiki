@@ -111,6 +111,21 @@ Data Type|`*/*`
 </details>
 
 <details>
+<summary>Citra - Antutu (3DS)</summary>
+<br>
+
+Option|Command/Input
+:-----|:-----------
+Name|Citra Antutu
+Package|com.antutu.ABenchMark
+Activity|org.citra.emu.ui.EmulationActivity
+RetroArch Core|
+Rom path key|SelectedGame
+Data Type|
+
+</details>
+
+<details>
 <summary>Dolphin (GC/Wii)</summary>
 <br>
 
