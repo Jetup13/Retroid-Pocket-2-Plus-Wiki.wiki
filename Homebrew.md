@@ -139,8 +139,10 @@ Title|Genre|Developer|
 
 Title|Genre|Developer|
 :----|:----|:--------|
+[Doukutsupsx](https://github.com/fgsfdsfgs/doukutsupsx)|Platformer|[fgsfdsfgs](https://github.com/fgsfdsfgs)
 [Escape from the North](https://reachcoding.eu/escape-from-the-north)|Puzzle|[reachCoding](https://reachcoding.eu/)
 [PSXFunkin](https://github.com/cuckydev/PSXFunkin)|Rhythem|[cuckydev](https://github.com/cuckydev/)
+[Rawpsx](https://github.com/fgsfdsfgs/rawpsx)|Platformer|[fgsfdsfgs](https://github.com/fgsfdsfgs)
 [Wartris](https://www.wartris.com/articles/view/wartris)|Puzzle|Pissteam
 [Wartris++](http://www.wartris.com/articles/view/wartris-2)|Puzzle|Pissteam
 
