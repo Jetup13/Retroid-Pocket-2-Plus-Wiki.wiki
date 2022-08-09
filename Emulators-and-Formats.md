@@ -24,7 +24,7 @@ Bandai WonderSwan|_**Libretro**_: Beetle Cygne|`.ws`, .pc2, `.zip`, .7z|
 Bandai WonderSwan Color|_**Libretro**_: Beetle Cygne|`.ws2`, .pc2, `.zip`, .7z|
 Chai Love|_**Libretro**_: Chai Love|.chai, .chailove|
 CHIP-8/S-CHIP/XO-CHIP|_**Libretro**_: JAXE|.ch8, .sc8, .xo8|
-Coleco Vision|_**Libretro**_: blueMSX _**Standalone**_: Gearcoleco|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z|_**Required:**_ coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
+Coleco Vision|_**Libretro**_: blueMSX, Gearcoleco|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z|_**Required:**_ coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
 Commodore Amiga|_**Libretro**_: PUAE 2021, PUAE|.adf, .hdf, .lha, .zip|_**Required:**_ kick33180.A500, kick34005.A500, kick40068.A1200
 Commodore Amiga CD32|_**Libretro**_: PUAE 2021, PUAE|.cue, .ccd, .chd, .lha, .nrg, .mds, .iso. .m3u|_**Required:**_ kick34005.A500, kick40063.A600, kick40068.A1200
 Commodore C128|_**Libretro**_: VICE x128|.d64, .d71, .d80, .d81, .d82, .g64, .g41, .x64, .t64, .tap, .prg, .p00, .crt, .bin, .zip, .gz, .d6z, .d7z, .d8z, .g6z, .g4z, .x6z, .cmd, .m3u, .vsf, .nib, .nbz|_**Required:**_ JiffyDOS_C128.bin, JiffyDOS_C64.bin, JiffyDOS_1541-II.bin, JiffyDOS_1571_repl310654.bin, JiffyDOS_1581.bin
