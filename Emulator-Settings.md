@@ -67,6 +67,11 @@ Framerate Control|Auto framskip > On|
 <td>Display OSD Messages > Off</td>
 <td></td>
 </tr>
+<tr>
+<td>RetroArch Quick Menu > Controls</td>
+<td>Port 1 Controls > Analog Controller (DualShock)</td>
+<td></td>
+</tr>
 </table>
 
 # Yaba Sanshiro 2
