@@ -67,10 +67,6 @@ Framerate Control|Auto framskip > On|
 <td>Display OSD Messages > Off</td>
 <td></td>
 </tr>
-<tr>
-<td>Port Settings</td>
-<td>Memory Card 1 Type > Separate Card Per Game (Game Title)
-<td></td>
 </table>
 
 # Yaba Sanshiro 2
