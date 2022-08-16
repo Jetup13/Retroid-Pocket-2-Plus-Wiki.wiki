@@ -1,18 +1,22 @@
 # DuckStation Standalone
 
-> App Settings
+> **App Settings**
 
 Category|Setting Change|Note
 :-------|:-------------|:---|
 General|Fast Boot > On|Skips PSX intro
 General|GPU Renderer > Vulkan|
+Display|Crop Mode > Only Overscan Aread|
+Display|Aspect Ratio > Auto (Match Display)|
+Display|Interger Upscaling > Disabled|
+Display|Linear Upscaling > Disabled|
 Display|Show Messages > Off|
 Enhancements|Resolution Scale > 1x|Some games might be able to play at 2x
 Enhancements|PGXP Geometry Correction > On|Disable if Resolution Scale is at 2x
 Enhancements|PGXP Culling Correction > On|
 Enhancements|PGXP Texture Correction > On|
 
-> Controller Settings
+> **Controller Settings**
 
 Category|Setting Change|Note
 :-------|:-------------|:---|
