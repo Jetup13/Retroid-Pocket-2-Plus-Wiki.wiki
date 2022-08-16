@@ -126,6 +126,10 @@ X Millennium (Sharp X1)|`xmil\`|IPLROM.X1, IPLROM.X1T
 
 # M3U Files
 
+<details>
+<summary>Setup 1: M3U file normal usage</summary>
+<br>
+
 The `.m3u` format is a playlist file. It's highly recommended to use `.m3u` files for your multi disc games. They are simple to create too:
 
 1. Create a text file
@@ -150,11 +154,17 @@ Final Fantasy IX (USA) (Disc 4).cue
 
 4. Save file and place in the same folder as the content
 
+</details>
+
+<details>
+<summary>Setup 2: M3U file with content in other folders</summary>
+<br>
+
 You can also have your content in different folders. This is useful for front-ends that might scan disc and m3u files, leading to multiple files. Simply write the path to the content in the m3u files.
 
-1. Let's say you typically place your psx games in `/sdcard0/roms/psx/`.
+1. Let's say you typically place your psx games in `/sdcard0/roms/psx/`. (External storage)
 
-2. Now create a folder outside the psx folder. Let's name it `psxmutltidisc`.
+2. Now create a folder outside the psx folder. Let's name it `psxmutltidisc`. (External storage)
 
 3. As an example lets use Metal Gear Solid and place each disc in the newly created folder `/sdcard0/roms/psxmultidisc/`. 
 
@@ -168,3 +178,47 @@ You can also have your content in different folders. This is useful for front-en
 5. Save and place the file in our example folder `/sdcard0/roms/psx/`
 
 Now your preferred front-end will only scan and show one file instead of three (in this case).
+
+</details>
+
+<details>
+<summary>Setup 3: M3U file with content in another folder for Duckstation scoped storage</summary>
+<br>
+
+Now, this one is tricky to explain. Due to Duckstation switching to 100% scoped storage you cannot use Setup 2 with it. You can continue using Setup 1 as normal but this for people that want to use M3U files and not have multiple entries in their game list. For setup we're going to follow Setup 2 up until the point of writing the M3U file as its drastically different. Bear with me. 
+
+1. Let's say you typically place your psx games in `/sdcard0/roms/psx/`. (External storage)
+
+2. Now create a folder outside the psx folder. Let's name it `psxmutltidisc`. (External storage)
+
+3. As an example lets use Metal Gear Solid and place each disc in the newly created folder `/sdcard0/roms/psxmultidisc/`. 
+
+4. Now you must write a uri path that Duckstation can recognize.
+
+* You can figure out the path by loading up Duckstation standalone > Long press any game > Game Properties > Look at Path
+* You will now get a long path that starts with the following:
+
+Path|Note
+:---|:---|
+`content://com.android.externalstorage.documents/tree/primary/%3pathtofile`|Internal Storage
+`content://com.android.externalstorage.documents/tree/stringofnumbersandletters/%3pathtofile`|External Storage
+
+* _**The Stringofnumbersandletters for External Storage noted above will be different from person to person. Keep this in mind**_
+* An even faster method: add the path to your mutlidisc folder to the game list for Duckstation > copy path of each disc > delete path afterwards 
+
+5. Now that we got the path write it in your:
+
+* My string of numbers & letters for my external storage is `0B64-2045` (_**Yours will be different**_)
+* For any spaces use `%20`
+* For any `/` after the root use `%2F` at the start
+
+```
+content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxdisc/document/0B67-2045%3Aroms%2Fpsxdisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%201)%20(Rev%201).chd
+content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxdisc/document/0B67-2045%3Aroms%2Fpsxdisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%202)%20(Rev%201).chd
+```
+
+6. Save and place the file in our example folder `/sdcard0/roms/psx/`
+
+_The M3U file will not work for anything but Duckstation._
+
+</details>
