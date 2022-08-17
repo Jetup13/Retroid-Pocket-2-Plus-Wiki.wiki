@@ -213,8 +213,8 @@ Path|Note
 * For any `/` after the root use `%2F` at the start
 
 ```
-content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxdisc/document/0B67-2045%3Aroms%2Fpsxdisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%201)%20(Rev%201).chd
-content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxdisc/document/0B67-2045%3Aroms%2Fpsxdisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%202)%20(Rev%201).chd
+content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxmultidisc/document/0B67-2045%3Aroms%2Fpsxdisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%201)%20(Rev%201).chd
+content://com.android.externalstorage.documents/tree/0B67-2045%3Aroms%2Fpsxmultidisc/document/0B67-2045%3Aroms%2Fpsxdisc%2FMetal%20Gear%20Solid%20(USA)%20(Disc%202)%20(Rev%201).chd
 ```
 
 6. Save and place the file in our example folder `/sdcard0/roms/psx/`
