@@ -46,7 +46,6 @@ Graphics|Crop Mode > Only Overscan Area|
 Graphics|Aspect Ratio > Auto (Match Display)|
 Graphics|Interger Upscaling > Disabled|
 Graphics|Linear Upscaling > Disabled|
-Graphics|Show Messages > Off|
 Graphics|PGXP Culling Correction > On|
 Graphics|PGXP Texture Correction > On|
 
