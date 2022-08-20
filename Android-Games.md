@@ -58,6 +58,7 @@ Final Fantasy 4 (3D Remake)|🟩||Xbox|Amazon Appstore version used.
 [Funkin-Android](https://github.com/luckydog7/Funkin-android/releases) (Friday Night Funkin)|🟧|Xbox||[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [GAROU: MARK OF THE WOLVES](https://play.google.com/store/apps/details?id=com.snkplaymore.android013)|🟩||Xbox|Analog reads four directions|
 [Grand Theft Auto 3](https://play.google.com/store/apps/details?id=com.rockstar.gta3)|🟩|Options > Draw Distance > 75%|Xbox|
+[Grand Theft Auto San Andreas](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa)|🟩||Xbox|
 Grand Theft Auto San Andreas|🟥||N/A|Amazon Appstore version used.|
 [Grand Theft Auto Vice City](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc)|🟩||Xbox|
 [Gris](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟥||Touch|
