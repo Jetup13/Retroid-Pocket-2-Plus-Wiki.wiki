@@ -100,6 +100,9 @@ Nimble Quest|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)
 [San Andreas Unity](https://github.com/GTA-ASM/SanAndreasUnity/wiki/Running-on-Android) (GTA SA Multiplayer)|🟧||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Sonic Robo Blast 2](https://www.srb2.org/download/#android-installations)|🟩|Head to options and setup the controls|Xbox|
 [Sonic 1 SMS](https://sonic-sms-remake.blogspot.com/p/one.html)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+[Sonic 1](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic 1 Decomp - RSDKv4)|🟩||Xbox/Touch|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+[Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic 2 Decomp - RSDKv4)|🟩||Xbox/Touch|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+[Sonic CD](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic CD Decomp - RSDKv4)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Source Engine Player](https://discord.com/invite/NaAhjQt6) (Half Life 2)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Spelunky Classic HD](https://yancharkin.itch.io/spelunky-classic-hd)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
