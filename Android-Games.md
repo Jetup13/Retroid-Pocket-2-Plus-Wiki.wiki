@@ -103,6 +103,7 @@ Nimble Quest|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)
 [Sonic 1](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic 1 Decomp - RSDKv4)|🟩||Xbox/Touch|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Sonic 2](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic 2 Decomp - RSDKv4)|🟩||Xbox/Touch|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Sonic CD](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic CD Decomp - RSDKv4)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+[Sonic Mania](https://github.com/Rubberduckycooly/Sonic-Mania-Decompilation) (Sonic Mania Decomp - RSDKv5)|🟥||N/A|Crashes
 [Source Engine Player](https://discord.com/invite/NaAhjQt6) (Half Life 2)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Spelunky Classic HD](https://yancharkin.itch.io/spelunky-classic-hd)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
