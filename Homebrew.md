@@ -75,13 +75,6 @@ Title|Genre|Developer|
 [Sushi The Cat](https://drive.google.com/file/d/1VnpwwHs32bGIkkeVOYbJzWHXmu-iIAmd/view?usp=sharing)|Platformer|N3TKAT
 [xniq](https://exelotl.itch.io/xniq)|Puzzle|[exelotl](https://exelotl.itch.io/xniq)
 
-# Love
-
-Title|Genre|Developer|
-:----|:----|:--------|
-[Duck Marines](https://tangramgames.itch.io/duckmarines)|Puzzle|[Tangram Games](https://tangramgames.dk/)
-[Sienna](https://tangramgames.itch.io/sienna)|Platformer|[Tangram Games](https://tangramgames.dk/)
-
 # MegaDrive/Genesis
 
 Title|Genre|Developer|
@@ -133,6 +126,7 @@ Title|Genre|Developer|
 [Super Homebrew War](https://gauauu.itch.io/super-homebrew-war)|Fighting|[gauauu](https://gauauu.itch.io/)
 [Touhou Rououmu](https://kyoske.sakura.ne.jp/index.cgi?p=%E6%9D%B1%E6%96%B9%E8%80%81%E6%A1%9C%E5%A4%A2)|Shoot 'em Up|[Kyoske](https://kyoske.sakura.ne.jp/)
 [Tower of Turmoil, The](https://cuttercross.itch.io/the-tower-of-turmoil)|Platformer|[CutterCross](https://cuttercross.itch.io/)
+[Underground Adventure](https://dale-coop.itch.io/underground-adventure)|Platformer|[dale-coop](https://dale-coop.itch.io/)
 [Wolfling](https://lazycow.itch.io/wolfling)|Action|[Lazycow](https://lazycow.itch.io/)
 
 # PlayStation
