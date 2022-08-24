@@ -1,4 +1,4 @@
-Here's a list of android games that have been tested on the Retroid Pocket 2 Plus. 
+Here's a list of android games that have been tested on the Retroid Pocket 2 Plus (on Android 9 unless otherwise noted). 
 
 Please refer to the Android Game ports wiki for anything that mentions it for setup and fixes [here](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports#native-apps).
 
