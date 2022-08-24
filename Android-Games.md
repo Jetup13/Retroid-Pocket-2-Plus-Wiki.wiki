@@ -95,6 +95,7 @@ Nimble Quest|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)
 [Pac-Man 256](https://play.google.com/store/apps/details?id=eu.bandainamcoent.pacman256)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
 [Reaper](https://play.google.com/store/apps/details?id=net.hexage.reaper)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
 [Retro Bowl](https://play.google.com/store/apps/details?id=com.newstargames.retrobowl)|🟩||Xbox|_* Credit to [mrwhistles](https://github.com/mrwhistles)_|
+[Rocks'n`Diamonds](https://www.artsoft.org/rocksndiamonds/download/)|🟩||Xbox|
 [RPG Tears Revolude](https://play.google.com/store/apps/details?id=kemco.wws.revolude)|🟩||Xbox|
 [RVGL](https://re-volt.io/downloads/game) (Re-Volt)|🟩||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [San Andreas Unity](https://github.com/GTA-ASM/SanAndreasUnity/wiki/Running-on-Android) (GTA SA Multiplayer)|🟧||Xbox|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
