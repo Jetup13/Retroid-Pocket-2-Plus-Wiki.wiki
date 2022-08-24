@@ -22,6 +22,7 @@ This portion are for native ports on the android platform.
 |[Open Lara](https://github.com/XProger/OpenLara) (Tomb Raider 1)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/Open%20Lara.txt)|Long press app icon > App info > Permissions > Storage > On. |Xbox|Change detail level to mid|
 |[OpenMW](https://github.com/xyzz/openmw-android/releases) (Morrowind)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/OpenMW.txt)|Change UI Scale Factor to around .80|Xbox/Touch|
 |[OpenRCT2](https://openrct2.org/) (Roller Coaster Tycoon 2)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/OpenRCT2.txt)||Touch|
+[Rocks'n`Diamonds](https://www.artsoft.org/rocksndiamonds/download/)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/RocksnDiamonds.txt)||Xbox|
 [RSDKv3](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation) (Sonic CD Decomp)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/RSDKv3.txt)||Xbox|
 [RSDKv4](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic 1 Decomp)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/RSDKv41.txt)||Xbox/Touch|
 [RSDKv4](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) (Sonic 2 Decomp)|[File Structure](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/GamePorts/RSDKv42.txt)||Xbox/Touch|
