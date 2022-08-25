@@ -122,7 +122,7 @@ Super Mario 64 Android|🟥||N/A|Black Screen|
 [Titan Quest](https://play.google.com/store/apps/details?id=com.dotemu.titanquest)|🟩||Xbox|UI scaling is off on some elements|
 [Titan Quest: Legendary Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestedition)|🟩||Xbox|UI scaling is off on some elements|
 [Tomb Raider](https://play.google.com/store/apps/details?id=com.squareenix.tombraider1classic)|🟩||Xbox|De-listed|
-[Undertale Mobile Mod](https://www.moddb.com/mods/undertale-mobile-mod/downloads)|🟩||TSM|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
+[Undertale Mobile Mod](https://www.moddb.com/mods/undertale-mobile-mod/downloads)|🟩||Touch Screen Mapper|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [VA-11 HALL-A](https://drive.google.com/drive/folders/1YM3VtTuzeWWge9Tk8GPPjWn2IRBSowgn)|🟩||Touch/V.Mouse|[Game Ports wiki](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/wiki/Game-Ports)|
 [VALKYRIE PROFILE: LENNETH](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.ValkyrieProfilew)|🟩||Xbox/Touch|Gamepad support is limited|
 [Vita Fighters](https://play.google.com/store/apps/details?id=com.Angrydevs.VitaFighters)|🟩||Xbox|
