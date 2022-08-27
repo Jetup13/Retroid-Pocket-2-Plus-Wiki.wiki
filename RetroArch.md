@@ -99,8 +99,7 @@ RetroArch|Will update later
 # Controller Fix
 
 * Update 1.10.0 changed the vendor id for the controller so you will need to update the controller config.
-
-> Open RetroArch by itself > Input > Port 1 Controls > Update each button > Save Controller Profile > Exit RetroArch
+* `Open RetroArch by itself > Input > Port 1 Controls > Update each button > Save Controller Profile > Exit RetroArch`
 
 ### Pre-configured Controller Profile
 
@@ -122,9 +121,9 @@ Select the three lines on top left > Select the RetroArch that needs to be updat
 Select `Autoconfig`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg2.png)
 Select `android` > Select `Copy` or `Move`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg3.png)
 
-</details>
-
 * Confirm everything is configured correctly by opening `RetroArch > Input > Port 1 Controls >`
+
+</details>
 
 # Adding L3/R3/Menu Buttons
 
