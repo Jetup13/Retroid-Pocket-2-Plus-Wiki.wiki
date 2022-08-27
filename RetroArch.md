@@ -124,6 +124,8 @@ Select `android` > Select `Copy` or `Move`|![](https://github.com/Jetup13/Retroi
 
 </details>
 
+* Confirm everything is configured correctly by opening `RetroArch > Input > Port 1 Controls >`
+
 # Adding L3/R3/Menu Buttons
 
 You can easily add L3/R3 buttons through an overlay.
