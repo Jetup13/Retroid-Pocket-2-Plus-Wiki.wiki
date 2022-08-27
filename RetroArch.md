@@ -96,6 +96,34 @@ RetroArch|Will update later
 
 </details>
 
+# Controller Fix
+
+* Update 1.10.0 changed the vendor id for the controller so you will need to update the controller config.
+
+> Open RetroArch by itself > Input > Port 1 Controls > Update each button > Save Controller Profile > Exit RetroArch
+
+### Pre-configured Controller Profile
+
+* Right Click > Save Link As
+
+Name|File
+:---|:--
+Retro Style|[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/LibretroConfigs/Retroid%20Pocket%20Controller.cfg)
+Xbox Style|[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/LibretroConfigs/X-Box%20Controller.cfg)
+
+<details>
+<summary>Adding controller config</summary>
+<br>
+
+Step|Image
+:---|:----|
+Open the `Files` App > Long press controller config files > Select `Copy to...` or `Move to...`|
+Select the three lines on top left > Select the RetroArch that needs to be updated|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg1.png)
+Select `Autoconfig`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg2.png)
+Select `android` > Select `Copy` or `Move`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg3.png)
+
+</details>
+
 # Adding L3/R3/Menu Buttons
 
 You can easily add L3/R3 buttons through an overlay.
