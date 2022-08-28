@@ -100,6 +100,8 @@ RetroArch|Will update later
 
 * Update 1.10.0 changed the vendor id for the controller so you will need to update the controller config.
 * `Open RetroArch by itself > Input > Port 1 Controls > Update each button > Save Controller Profile > Exit RetroArch`
+* If your A/B are flipped for the menu after updating controls:`RetroArch > Settings > Input > Menu Controls > Menu Swap OK and Cancel Buttons > Enable or Disable to your preference`
+* [Video](https://youtu.be/zbOUumVv6xg)
 
 ### Pre-configured Controller Profile
 
