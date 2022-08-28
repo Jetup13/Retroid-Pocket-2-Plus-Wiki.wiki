@@ -98,14 +98,18 @@ RetroArch|Will update later
 
 # Controller Fix
 
+### Setup 1: Manual setup
+
 * Update 1.10.0 changed the vendor id for the controller so you will need to update the controller config.
 * `Open RetroArch by itself > Input > Port 1 Controls > Update each button > Save Controller Profile > Exit RetroArch`
 * If your A/B are flipped for the menu after updating controls:`RetroArch > Settings > Input > Menu Controls > Menu Swap OK and Cancel Buttons > Enable or Disable to your preference`
 * [Video](https://youtu.be/zbOUumVv6xg)
 
-### Pre-configured Controller Profile
+### Setup 2: Pre-configured Controller Profile
 
 * Right Click > Save Link As
+* Use only one cfg file with your RP2+ is currently set too
+* [Video](https://youtu.be/oVOmuTmhcq4)
 
 Name|File
 :---|:--
@@ -115,6 +119,7 @@ Xbox Style|[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob
 <details>
 <summary>Adding controller config</summary>
 <br>
+
 
 Step|Image
 :---|:----|
