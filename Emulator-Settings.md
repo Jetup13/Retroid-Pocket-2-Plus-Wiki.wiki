@@ -72,6 +72,14 @@ Click the Controller Icon > `GameCube Controller 1` > Select `Emulated` > Config
 
 * To hide the Touch Screen layout: `Settings > Input > Input Layout Transparency 100%`
 
+# Mupen64Plus FZ Pro
+
+### Controller Settings
+
+> If for some reason you lost controller support:
+
+* Click the `☰` in the top left > `Profiles` > `+ New` and name controller profile > Configure controls > Back out > `Profiles` > `Select Profiles` > `Controller 1 Profile` > Select Profile
+
 # PPSSPP Standalone
 
 Category|Setting Change|Note|
