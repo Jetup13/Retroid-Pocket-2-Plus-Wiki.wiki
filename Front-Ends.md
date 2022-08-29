@@ -51,7 +51,7 @@ Preview 1|Preview 2|
 <summary>How to change default emulator</summary>
 <br>
 
-1. On the `Platforms` tab select the pen icon > Player Settings drop down
+1. On the `Platforms` click 🖊️ > `Player Settings` drop down
 
 2. Select the emulator > `Save`
 
