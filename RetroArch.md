@@ -108,7 +108,7 @@ RetroArch|Will update later
 ### Setup 2: Pre-configured Controller Profile
 
 * Right Click > Save Link As
-* Use only one cfg file with your RP2+ is currently set too
+* Download only *one* cfg your RP2+ control style currently set too (Android Settings > Handheld Settings > Input > Controller Style)
 * [Video](https://youtu.be/oVOmuTmhcq4)
 
 Name|File
