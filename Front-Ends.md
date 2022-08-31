@@ -85,7 +85,29 @@ Preview 1|Preview 2|
 
 </details>
 
-# Launch Commands for Retroid Launcher
+# Retroid Launcher
+
+The Retroid Launcher is one of two preinstalled front-ends that you can use when loading up your Retroid Pocket 2 Plus.
+
+You can do the following in the Retroid Launcher:
+
+* Add systems, roms, and launch apps
+* Use Retroid's RetroArch/Standalone preconfigured setup
+* _To use Retroid's preconfigured RetroArch/Standalone setup:`Retroid Launcher System Screen > Setup`_
+* _To switch cover art with your own on the device: long press the game and select "Box Cover" and navigate to the `.png`._
+* _To add your own custom box art via computer place your `.pngs` in the Internal storage `RP3Launcher\Emulations\systemname` folders. Make sure to exit and re-enter the Retroid Launcher for it to take effect._
+
+<details>
+<summary>Retroid Launcher Images</summary>
+<br>
+
+Retroid Launcher Home|Add Systems|Game List View 1|Gamelist View 2|
+:--------------------:|:----------:|:---------------:|:--------------:|
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlhome.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdsystems.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlview1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlview2.png)
+
+</details>
+
+### Launch Commands
 
 * These are launch commands for the Retroid Launcher. 
 * To add: Retroid Launcher > Game list > Edit > New
