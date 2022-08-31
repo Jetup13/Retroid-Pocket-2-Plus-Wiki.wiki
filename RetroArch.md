@@ -7,7 +7,7 @@ You can enable this by opening the `Retroid Launcher > Setup > RetroArch Setup`
 Here's a few settings I go through personally whenever I load and setup RetroArch myself
 
 <details>
-<summary>Settings</summary>
+<summary>Settings Dropdown</summary>
 <br>
 
 * _To save configuration: `Main Menu > Configuration File > Save Current Configuration`_
@@ -58,12 +58,12 @@ Here's a few settings I go through personally whenever I load and setup RetroArc
 </details>
 
 <details>
-<summary>Hotkeys</summary>
+<summary>Hotkeys Dropdown</summary>
 <br>
 
 If your not planning on using a overlay then it might be best to setup hotkeys. Hotkeys can used to enable RetroArch features quickly with a press a few buttons. 
 
-_Anything with a ✓ is up to the user_
+* _Anything with a ✓ is up to the user_
 
 Navigate to RetroArch > Settings > Input > Hotkeys
 
@@ -79,30 +79,14 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 
 </details>
 
-<details>
-<summary>Retroarch.cfg file</summary>
-<br>
-
-Here's the `retroarch.cfg` for each Retroarch. These are the with the changes shown above. `DO NOT MIX RETROARCH CONFIG FILES`. Some parts of a config are meant for the version being loaded (Such as directory's for cores and online updater addresses). These configs assume you have your controller set to `Xbox` 
-
-_I highly suggest setting up RetroArch yourself or use Retroids pre-configured setup._
-
-|RetroArch version|File Location|
-|:----------------|:------------|
-RetroArch (AArch64)|[Internal shared storage\Android\data\com.retroarch.aarch64\files](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/LibretroConfigs/RetroArchAArch64.zip)
-RetroArch Plus|Will update later
-RetroArch 32 Bit|Internal shared storage\Android\data\com.retroarch.ra32\files
-RetroArch|Will update later
-
-</details>
-
 # Controller Fix
 
 ### Setup 1: Manual setup
 
 * Update 1.10.0 changed the vendor id for the controller so you will need to update the controller config.
-* `Open RetroArch by itself > Input > Port 1 Controls > Update each button > Save Controller Profile > Exit RetroArch`
-* If your A/B are flipped for the menu after updating controls:`RetroArch > Settings > Input > Menu Controls > Menu Swap OK and Cancel Buttons > Enable or Disable to your preference`
+* Open `RetroArch` by itself > `Input` > `Port 1 Controls` > Update each button > `Save Controller Profile` > `Exit RetroArch`
+* If using multiple RetroArch's (64bit & 32bit) update controller config for both
+* If your A/B are flipped for the menu after updating controls:`RetroArch` > `Settings` > `Input` > `Menu Controls` > `Menu Swap OK and Cancel Buttons` > Enable or Disable to your preference
 * [Video](https://youtu.be/zbOUumVv6xg)
 
 ### Setup 2: Pre-configured Controller Profile
@@ -124,8 +108,8 @@ Xbox Style|[Download](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob
 Step|Image
 :---|:----|
 Open the `Files` App > Long press controller config files > Select `Copy to...` or `Move to...`|
-Select the three lines on top left > Select the RetroArch that needs to be updated|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg1.png)
-Select `Autoconfig`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg2.png)
+Select `☰` on top left > Select the RetroArch that needs to be updated|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg1.png)
+Select `autoconfig`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg2.png)
 Select `android` > Select `Copy` or `Move`|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/controllercfg3.png)
 
 * Confirm everything is configured correctly by opening `RetroArch > Input > Port 1 Controls >`
