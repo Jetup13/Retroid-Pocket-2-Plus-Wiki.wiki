@@ -6,6 +6,8 @@ You can enable this by opening the `Retroid Launcher > Setup > RetroArch Setup`
 
 Here's a few settings I go through personally whenever I load and setup RetroArch myself
 
+* [Video of Setup](https://youtu.be/Z48_28Ppnpg)
+
 <details>
 <summary>Settings Dropdown</summary>
 <br>
