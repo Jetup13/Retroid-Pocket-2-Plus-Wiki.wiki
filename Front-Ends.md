@@ -29,8 +29,10 @@ Preview 1|Preview 2|
 
 </details>
 
+### How to add systems to Daijishou
+
 <details>
-<summary>How to add systems</summary>
+<summary>Add systems</summary>
 <br>
 
 1. `Settings` > `Download Platforms` > Select each system you want to add > `Import`
@@ -47,8 +49,10 @@ Preview 1|Preview 2|
 
 </details>
 
+### How to change default emulator for Daijishou
+
 <details>
-<summary>How to change default emulator</summary>
+<summary>Change default emulator</summary>
 <br>
 
 1. On the `Platforms` click 🖊️ > `Player Settings` drop down
@@ -61,8 +65,10 @@ Preview 1|Preview 2|
 
 </details>
 
+### How to change emulator per game for Daijishou
+
 <details>
-<summary>How to change emulator per game</summary>
+<summary>Change emulator per game</summary>
 <br>
 
 1. `Library` > Swipe the bottom section to the right until you get to `Edit Item`
@@ -75,8 +81,10 @@ Preview 1|Preview 2|
 
 </details>
 
+### How to download wallpaper packs for Daijishou
+
 <details>
-<summary>How download a wallpaper pack</summary>
+<summary>Wallpaper packs</summary>
 <br>
 
 1. `Settings` > Scroll down to `Appearance` > `Download platform wallpapers pack`
@@ -97,15 +105,64 @@ You can do the following in the Retroid Launcher:
 * _To switch cover art with your own on the device: long press the game and select "Box Cover" and navigate to the `.png`._
 * _To add your own custom box art via computer place your `.pngs` in the Internal storage `RP3Launcher\Emulations\systemname` folders. Make sure to exit and re-enter the Retroid Launcher for it to take effect._
 
+### How to add systems to Retroid Launcher
+
 <details>
-<summary>Retroid Launcher Images</summary>
+<summary>Add Systems dropdown</summary>
 <br>
 
-Retroid Launcher Home|Add Systems|Game List View 1|Gamelist View 2|
-:--------------------:|:----------:|:---------------:|:--------------:|
-![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlhome.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdsystems.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlview1.png)|![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlview2.png)
+* Click `Systems` > Select a system you wish to add > Ok
+
+Image
+:----
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdsystem1.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdsystem2.png)
 
 </details>
+
+### How to add roms to Retroid Launcher
+
+<details>
+<summary>Add roms dropdown</summary>
+<br>
+
+* Select the system > `roms` > select either internal storage or external > locate and select the systems roms folder > `scan`
+* The Retroid Launcher has tons of problems with numbered series you can edit the title by long pressing game > `Rename This Game`
+
+Image
+:----
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdroms1.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdroms2.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdroms3.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdroms4.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rladdroms5.png)
+
+</details>
+
+### How to change default emulator for system in Retroid Launcher
+
+<details>
+<summary>Change emulator dropdown</summary>
+<br>
+
+* Click `Edit` > Select emulator for the dropdown > Click `Save`
+* Read Launch Commands sections to learn how to add emulators/cores
+
+Image
+:----
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlemulator1.png)
+![](https://github.com/Jetup13/Retroid-Pocket-2-Plus-Wiki/blob/main/Images/rlemulator2.png)
+
+</details>
+
+### How to add game to favorite for Retroid Launcher
+
+* Long press game > Set Favorite
+* To switch to Favorite filter: Swipe left side of screen > `Favorite`
+
+### How to orginize system list for Retroid Launcher
+
+* Long press system image > Move system image
 
 ### Launch Commands
 
