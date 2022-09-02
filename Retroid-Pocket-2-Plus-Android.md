@@ -55,6 +55,10 @@ To set input style or check other input related options: `Android setting > Hand
 
 To enable virtual mouse mode simply hold the Home button for 3 seconds. To disable hold the Home button again for 3 seconds
 
+# Kernel Source
+
+* Retroid Pocket 2 Plus kernel source can be found [here](https://github.com/turtleletortue/android_kernel_retroid_pocket2plus)
+
 # Retroid Launcher
 
 The Retroid Launcher is one of two preinstalled front-ends that you can use when loading up your Retroid Pocket 2 Plus.
