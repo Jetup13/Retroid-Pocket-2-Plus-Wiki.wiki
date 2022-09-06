@@ -79,6 +79,7 @@ Click the Controller Icon > `GameCube Controller 1` > Select `Emulated` > Config
 > If for some reason you lost controller support:
 
 * Click the `☰` in the top left > `Profiles` > `+ New` and name controller profile > Configure controls > Back out > `Profiles` > `Select Profiles` > `Controller 1 Profile` > Select Profile
+* If the above still doesn't work trying updating controller for each game by long pressing game icon > `GameCube Input`
 
 # PPSSPP Standalone
 
