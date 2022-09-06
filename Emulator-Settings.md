@@ -66,7 +66,8 @@ Use the [community config](https://mega.nz/file/eQIGhJJb#UnsV-GN6x1-L4VPBo5B8AuF
 
 ### Dolphin Controller Fix (RP2+ 1.10.0 update)
 
-Click the Controller Icon > `GameCube Controller 1` > Select `Emulated` > Configure controller buttons
+* Click the Controller Icon > `GameCube Controller 1` > Select `Emulated` > Configure controller buttons
+* If the above still doesn't work trying updating controller input for each game by long pressing game icon > `GameCube Input`
 
 # EasyRPG Standalone
 
@@ -79,7 +80,6 @@ Click the Controller Icon > `GameCube Controller 1` > Select `Emulated` > Config
 > If for some reason you lost controller support:
 
 * Click the `☰` in the top left > `Profiles` > `+ New` and name controller profile > Configure controls > Back out > `Profiles` > `Select Profiles` > `Controller 1 Profile` > Select Profile
-* If the above still doesn't work trying updating controller for each game by long pressing game icon > `GameCube Input`
 
 # PPSSPP Standalone
 
