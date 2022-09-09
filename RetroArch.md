@@ -83,6 +83,10 @@ Navigate to RetroArch > Settings > Input > Hotkeys
 
 # Controller Fix
 
+### Retroid config
+
+* If your using Retroids own Retroarch.cfg simply: Open `Retroid Launcher` > `Setup` > `RetroArch Setup` > `Ok`
+
 ### Setup 1: Manual setup
 
 * Update 1.10.0 changed the vendor id for the controller so you will need to update the controller config.
