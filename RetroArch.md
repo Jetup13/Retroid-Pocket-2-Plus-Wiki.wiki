@@ -298,10 +298,10 @@ Simply place the patch in the same folder as the rom and make sure its the same 
 Version|Download|Recommended
 :------|:-------|:---------|
 Google Play|[Download](https://play.google.com/store/apps/developer?id=Libretro)|❌
-Nightly RetroArch|[Download](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|
-Nightly RetroArch 32bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)|
-Nightly RetroArch 64bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)|
-Stable RetroArch|[Download](https://buildbot.libretro.com/stable/1.10.3/android/RetroArch.apk)|
+Nightly RetroArch|[Download](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|🔶
+Nightly RetroArch 32bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)|🔶
+Nightly RetroArch 64bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)|🔶
+Stable RetroArch|[Download](https://buildbot.libretro.com/stable/1.10.3/android/RetroArch.apk)|✔️
 Stable RetroArch 32bit|[Download](https://buildbot.libretro.com/stable/1.10.3/android/RetroArch_ra32.apk)|✔️
 Stable RetroArch 64bit|[Download](https://buildbot.libretro.com/stable/1.10.3/android/RetroArch_aarch64.apk)|✔️
 
