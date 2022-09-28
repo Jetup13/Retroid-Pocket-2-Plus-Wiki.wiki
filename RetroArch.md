@@ -285,6 +285,14 @@ Simply place the patch in the same folder as the rom and make sure its the same 
 ./Bishoujo Senshi Sailor Moon SuperS - Fuwafuwa Panic (Japan).zip
 ```
 
+If the core doesn't support softpatching you can use online patching tools.
+
+Tool
+:---
+[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
+[Hack64](https://hack64.net/tools/patcher.php)
+[IPS ROM Patcher](https://bbbradsmith.github.io/ipstool/)
+
 # Updating
 
 ### Updating RetroArch
