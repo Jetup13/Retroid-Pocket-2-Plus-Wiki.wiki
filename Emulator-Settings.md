@@ -25,7 +25,8 @@ Settings|Device Vibration > On|
 Port 1|Controller Type > Analog Controller (DualShock)|
 Port 1|Use Analog Sticks for D-Pad in Digital Mode > On|
 
-* _To enable touch screen menu button: `Touchscreen Controller Settings > Change Type > Light gun`. Then `Add/Remove Buttons > Remove everything but OpenPauseMenu`. Make sure Auto-Hide Touchscreen Controller is off_
+> Enable touch screen menu button 
+* `Touchscreen Controller Settings > Change Type > Light gun` > `Add/Remove Buttons > Remove everything but OpenPauseMenu`. Make sure Auto-Hide Touchscreen Controller is off
 
 <details>
 <summary>DuckStation Scoped Storage Update</summary>
@@ -72,6 +73,12 @@ Use the [community config](https://mega.nz/file/eQIGhJJb#UnsV-GN6x1-L4VPBo5B8AuF
 # EasyRPG Standalone
 
 * To hide the Touch Screen layout: `Settings > Input > Input Layout Transparency 100%`
+
+# MelonDS Android Standalone
+
+* Download latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github
+* `Actions` > Select latest working `Workflow` > fownload `melonds-android.zip` under `Artifacts`
+* `Settings` > `Input` > `Layouts` > `+` to remove on-screen buttons
 
 # Mupen64Plus FZ Pro
 
