@@ -1,3 +1,5 @@
+# Standalone Emulators
+
 Emulator|Link 1|Link 2|System|Recommended|Note|Price
 :-------|:-----|:-----|:-----|:----------:|:---|:---
 AetherSX2|[Google Play](https://play.google.com/store/apps/details?id=xyz.aethersx2.android)|[Website](https://www.aethersx2.com/archive/)|ps2|🟩|Use alpha builds|Free
