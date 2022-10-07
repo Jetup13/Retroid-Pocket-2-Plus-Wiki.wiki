@@ -299,7 +299,8 @@ Tool
 
 * Simply download apk and install to update RetroArch
 * Nightly builds are the latest compiled but may have problems
-* Use stable 64bit and/or 32bit
+* Recommended to use stable releases
+* RetroArch without AArch64 and 32bit in the title is both 64/32 bit
 * Google Play builds are ancient 
 * Pre-installed build is 1.9.14 (DEC/05/2021)
 
