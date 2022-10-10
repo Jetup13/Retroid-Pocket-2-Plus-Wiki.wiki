@@ -10,8 +10,10 @@ ePSXe|[Google Play](https://play.google.com/store/apps/details?id=com.epsxe.ePSX
 Flycast|[Github](https://github.com/flyinghead/flycast)||dreamcast|🟩||Free
 FPSe|[Google Play](https://play.google.com/store/apps/details?id=com.emulator.fpse)||psx|🟥||$2.49
 MelonDS-Android|[Google Play](https://play.google.com/store/apps/details?id=me.magnum.melonds)|[Github](https://github.com/rafaelvcaetano/melonDS-android)|nds|🟩|Use latest working Artifact build|Free
+M64Plus FZ|[Google Play](https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita)|[Github](https://github.com/fzurita/mupen64plus-ae)|n64|🟩|Use latest working Artifact build|Free/$3.99
 PPSSPP|[Google Play](https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp)|[Website](https://buildbot.orphis.net/ppsspp/index.php)|psp|🟩||Free/Support
 Redream|[Google Play](https://play.google.com/store/apps/details?id=io.recompiled.redream)||dreamcast|🟩||Free/Support
+Snes9x EX+|[Google Play](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus)||snes|🟧||Free
 
 # Artifacts
 
