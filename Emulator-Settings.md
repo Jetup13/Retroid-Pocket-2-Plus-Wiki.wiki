@@ -38,7 +38,7 @@ Port 1|Use Analog Sticks for D-Pad in Digital Mode > On|
 
 </details>
 
-### DuckStation Beta
+#### DuckStation Beta
 
 * If using [beta](https://www.duckstation.org/android/) build
 
