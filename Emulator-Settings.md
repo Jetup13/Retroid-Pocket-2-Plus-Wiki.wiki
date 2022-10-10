@@ -1,11 +1,19 @@
 # DuckStation Standalone
 
+#### DuckStation Google Play version (OLD)
+
+* If using older Google Play version use these settings
+
+<details>
+<summary>DuckStation Google Play Settings Dropdown</summary>
+<br>
+
 > **App Settings**
 
 Category|Setting Change|Note
 :-------|:-------------|:---|
 General|Fast Boot > On|Skips PSX intro
-General|GPU Renderer > Vulkan|
+General|GPU Renderer > Vulkan|Or OpenGl
 Display|Crop Mode > Only Overscan Area|
 Display|Aspect Ratio > Auto (Match Display)|
 Display|Interger Upscaling > Disabled|
@@ -28,8 +36,14 @@ Port 1|Use Analog Sticks for D-Pad in Digital Mode > On|
 > Enable touch screen menu button 
 * `Touchscreen Controller Settings > Change Type > Light gun` > `Add/Remove Buttons > Remove everything but OpenPauseMenu`. Make sure Auto-Hide Touchscreen Controller is off
 
+</details>
+
+### DuckStation Beta
+
+* If using [beta](https://www.duckstation.org/android/) build
+
 <details>
-<summary>DuckStation Scoped Storage Update</summary>
+<summary>DuckStation Beta Settings Dropdown</summary>
 <br>
 
 > **App Settings**
@@ -90,6 +104,10 @@ Use the [community config](https://mega.nz/file/eQIGhJJb#UnsV-GN6x1-L4VPBo5B8AuF
 
 # PPSSPP Standalone
 
+<details>
+<summary>PPSSPP Settings Dropdown</summary>
+<br>
+
 Category|Setting Change|Note|
 :-------|:-------------|:---|
 Rendering Mode|Backend > OpenGL|
@@ -97,7 +115,13 @@ Rendering Mode|Mode > Buffered Rendering|Switch to Non-buffered if you have prob
 Framerate Control|Frame skipping > 1|
 Framerate Control|Auto framskip > On|
 
+</details>
+
 # SwanStation (Libretro)
+
+<details>
+<summary>Settings Dropdown</summary>
+<br>
 
 <table>
 <tr>
@@ -131,7 +155,15 @@ Framerate Control|Auto framskip > On|
 </tr>
 </table>
 
+</details>
+
 # Yaba Sanshiro 2
+
+#### Settings
+
+<details>
+<summary>Settings Dropdown</summary>
+<br>
 
 Setting|Option|
 :------|:-----|
@@ -141,6 +173,8 @@ Aspect Ratio|4:3
 Sound Engine|Legacy
 Sound Time Synchronization|Real Time
 
-### YabaSanshiro Controller Fix (RP2+ 1.10.0 update)
+</details>
+
+#### YabaSanshiro Controller Fix (RP2+ 1.10.0 update)
 
 Click the `☰` in the top left > `Settings` > `Player1 Input Device` > Select `Choose` > Select the controller > `Edit Key Map`
