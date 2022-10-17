@@ -52,6 +52,7 @@ Title|Genre|Developer|
 [Postie](https://invertedhat.itch.io/postie)|Platformer|[invertedHat](https://invertedhat.itch.io/)
 [Ruby & Rusty Save The Crows](https://maxoakland.itch.io/ruby-rusty-save-the-crows)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Tobu Tobu Girl Deluxe](https://tangramgames.dk/tobutobugirldx/)|Platformer|[Tangram Games](https://tangramgames.dk/)
+[Unearthed](https://benjelter.itch.io/unearthed)|Puzzle|[BenJelter](https://benjelter.itch.io)
 
 # Game Boy Advance
 
