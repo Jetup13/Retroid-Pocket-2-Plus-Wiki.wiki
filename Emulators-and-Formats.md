@@ -182,7 +182,7 @@ Now your preferred front-end will only scan and show one file instead of three (
 </details>
 
 <details>
-<summary>Setup 3: M3U file with content in another folder for Duckstation scoped storage</summary>
+<summary>Setup 3: M3U file with content in another folder for Duckstation beta</summary>
 <br>
 
 Now, this one is tricky to explain. Due to Duckstation switching to 100% scoped storage you cannot use Setup 2 with it. You can continue using Setup 1 as normal but this for people that want to use M3U files and not have multiple entries in their game list. For setup we're going to follow Setup 2 up until the point of writing the M3U file as its drastically different. Bear with me. 
