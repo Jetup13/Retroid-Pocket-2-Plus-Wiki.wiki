@@ -90,8 +90,8 @@ Use the [community config](https://mega.nz/file/eQIGhJJb#UnsV-GN6x1-L4VPBo5B8AuF
 
 # MelonDS Android Standalone
 
-* Download latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github
-* `Actions` > Select latest working `Workflow` > fownload `melonds-android.zip` under `Artifacts`
+* Download second to latest [artifact](https://github.com/rafaelvcaetano/melonDS-android/actions) on github
+* `Actions` > Select latest working `Workflow` > download `melonds-android.zip` under `Artifacts`
 * `Settings` > `Input` > `Layouts` > `+` to remove on-screen buttons
 
 # Mupen64Plus FZ Pro
