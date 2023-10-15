@@ -1,6 +1,6 @@
 # Homebrew Games
 
-* Links to legally free homebrew games that can be played through emulators
+* Links to legally free & paid homebrew games that can be played through emulators
 * Turn off boot bios if the game fails to load
 
 # Game Boy
@@ -13,6 +13,7 @@ Title|Genre|Developer|
 [Binding of Isaac, The: Game Boy Edition](https://jrob774.itch.io/the-binding-of-isaac-gbjam8-edition)|Roguelike|[Joshua Robertson](https://jrob774.itch.io/)
 [Bitterroot](https://horatiunyc.itch.io/bitterroot)|Adventure|[Horatie.nyc](https://horatiunyc.itch.io/)
 [Black Castle](https://user0x7f.itch.io/black-castle)|Action Platformer|[User0x7f](https://user0x7f.itch.io/)
+[Blink's Pet](https://maxoakland.itch.io/blinks-pet-lizard)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Breksta's Cat](https://notimplementedlife.itch.io/brekstascat)|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
 [Cookies Bakery](https://leafthief.itch.io/cookies-bakery)|Simulation|[leafthief](https://leafthief.itch.io/)
 [Crate Place](https://reachcoding.eu/crate-place)|Puzzle|[reachCoding](https://reachcoding.eu/)
@@ -29,8 +30,11 @@ Title|Genre|Developer|
 [LURK](https://anildemir.itch.io/lurk)|Action|[Anil Demir](https://anildemir.itch.io/)
 [Make Way](https://minihamsterproductions.itch.io/make-way)|Adventure|[Mini Hamster Productions](https://minihamsterproductions.itch.io/)
 [Midterm Moments](https://toadstoolpicnic.itch.io/midterm-moments)|Visual Novel|[Toadstoolpicnic](https://toadstoolpicnic.itch.io/)
+[Pack-O: The Last One](https://maxoakland.itch.io/packo-the-last-one)|Puzzle|[Max Oakland](https://maxoakland.itch.io/)
+[Puppers Delivers](https://maxoakland.itch.io/puppersdelivers)|Action Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Rubik](https://notimplementedlife.itch.io/rubik)|Puzzle|[NotImplementedLife](https://notimplementedlife.itch.io/)
 [Sam Mallard – The Case of the Missing Swan](https://snorpung.itch.io/sam-mallard-gb)|Adventure|[snorpung](https://snorpung.itch.io/)
+[Sapphire & Shiny Kidnap the Crows](https://maxoakland.itch.io/sapphire-and-shiny-kidnap-the-crows)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Sherlock: A Study in Scarlet](https://lankgod.itch.io/sherlock-a-study-in-scarlet)|Adventure|[lankgod](https://lankgod.itch.io/)
 [Super Imposter Bros](https://lumpytouch.itch.io/super-impostor-bros)|Platformer|[Lumpy](https://lumpytouch.itch.io/)
 [Sushi Nights](https://zalo.itch.io/sushi-nights)|Platformer|[Zalo](https://zalo.itch.io/)
@@ -41,18 +45,24 @@ Title|Genre|Developer|
 [Trabant](https://notimplementedlife.itch.io/trabant)|Simulation|[NotImplementedLife](https://notimplementedlife.itch.io/)
 [Usurper Ghoul](https://evandahm.itch.io/usurper-ghoul)|Adventure|[evvandahm](https://evandahm.itch.io/)
 [Warp Coin Catastrophe, The](http://game.warp.world/)|Visual Novel|[Proximity Sound](https://proximitysound.itch.io/)
+[Wink & the Broken Robot (Beta)](https://maxoakland.itch.io/wink-gameboy)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Wishing Sarah](https://asteristic.itch.io/wishing-sarah)|Adventure|[Asteristic Game Studio](https://asteristic.itch.io/)
 
 # Game Boy Color
 
 Title|Genre|Developer|
 :----|:----|:--------|
+[Blink's Pet](https://maxoakland.itch.io/blinks-pet-lizard)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Opossum Country](https://benjelter.itch.io/opossum-country)|Adventure|[BenJelter](https://benjelter.itch.io/)
+[Pack-O: The Last One](https://maxoakland.itch.io/packo-the-last-one)|Puzzle|[Max Oakland](https://maxoakland.itch.io/)
 [Piecrust](https://pdroms.de/files/nintendo-gameboy-gb-gameboycolor-gbc/pie-crust-v1-0)|Puzzle|Jarvik7
 [Postie](https://invertedhat.itch.io/postie)|Platformer|[invertedHat](https://invertedhat.itch.io/)
+[Puppers Delivers](https://maxoakland.itch.io/puppersdelivers)|Action Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Ruby & Rusty Save The Crows](https://maxoakland.itch.io/ruby-rusty-save-the-crows)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
+[Sapphire & Shiny Kidnap the Crows](https://maxoakland.itch.io/sapphire-and-shiny-kidnap-the-crows)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 [Tobu Tobu Girl Deluxe](https://tangramgames.dk/tobutobugirldx/)|Platformer|[Tangram Games](https://tangramgames.dk/)
 [Unearthed](https://benjelter.itch.io/unearthed)|Puzzle|[BenJelter](https://benjelter.itch.io)
+[Wink & the Broken Robot (Beta)](https://maxoakland.itch.io/wink-gameboy)|Platformer|[Max Oakland](https://maxoakland.itch.io/)
 
 # Game Boy Advance
 
