@@ -310,9 +310,9 @@ Google Play|[Download](https://play.google.com/store/apps/developer?id=Libretro)
 Nightly RetroArch|[Download](https://buildbot.libretro.com/nightly/android/RetroArch.apk)|🔶
 Nightly RetroArch 32bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_ra32.apk)|🔶
 Nightly RetroArch 64bit|[Download](https://buildbot.libretro.com/nightly/android/RetroArch_aarch64.apk)|🔶
-Stable RetroArch|[Download](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch.apk)|✔️
-Stable RetroArch 32bit|[Download](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch_ra32.apk)|✔️
-Stable RetroArch 64bit|[Download](https://buildbot.libretro.com/stable/1.15.0/android/RetroArch_aarch64.apk)|✔️
+Stable RetroArch|[Download](https://buildbot.libretro.com/stable/1.19.0/android/RetroArch.apk)|✔️
+Stable RetroArch 32bit|[Download](https://buildbot.libretro.com/stable/1.19.0/android/RetroArch_ra32.apk)|✔️
+Stable RetroArch 64bit|[Download](https://buildbot.libretro.com/stable/1.19.0/android/RetroArch_aarch64.apk)|✔️
 
 ### Updating Cores
 
